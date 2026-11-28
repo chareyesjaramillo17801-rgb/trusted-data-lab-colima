@@ -62,12 +62,18 @@ def principal():
  sniiv['mes']=sniiv['mes'].astype('string').str.lower()
  sniiv['clave_estado']=sniiv['clave_estado'].astype('string').str.zfill(2)
  sniiv['clave_municipio']=sniiv['clave_municipio'].astype('string').str.zfill(3)
- sv,sr=validar_sniiv(sniiv)
+ sv,sr=validar_sniiv(sniiv) 
  shf=pd.read_excel(origen_shf)
- shf=agregar_linaje(shf,origen_shf,[f'shf:excel_fila:{i+2}' for i in range(len(shf))])
- shf=normalizar_columnas_texto(shf,['Estado','Municipio','Global'])
- # Solo Colima; el resto del archivo SHF es contexto nacional, no defectos.
- shf=shf.loc[shf['Estado'].eq('Colima').fillna(False)].copy().reset_index(drop=True)
+
+ # E3: filtrado temprano, conservando el linaje original.
+ shf=normalizar_columnas_texto(shf,['Estado'])
+ shf=shf.loc[shf['Estado'].eq('Colima').fillna(False)].copy()
+
+ ids_shf=[f'shf:excel_fila:{i+2}' for i in shf.index]
+
+ shf=agregar_linaje(shf,origen_shf,ids_shf)
+ shf=normalizar_columnas_texto(shf,['Municipio','Global'])
+ shf=shf.reset_index(drop=True)
  hv,hr=validar_shf(shf)
  if sv.empty or hv.empty: raise RuntimeError('Puerta de calidad: una fuente quedó sin datos válidos')
  sv['mes_numero']=sv['mes'].map(MESES).astype(int)
@@ -80,9 +86,26 @@ def principal():
  guardar(sr,ROOT/'data/cuarentena/sniiv.parquet')
  guardar(hr,ROOT/'data/cuarentena/shf_colima.parquet')
  # Mantener granulares separados; unir únicamente agregados trimestrales municipales.
- s_ag=sv.groupby(['municipio','año','trimestre'],as_index=False).agg(viviendas=('viviendas','sum'))
- vinculos=vinculos_agregacion(sv,['municipio','año','trimestre'])
- s_ag=s_ag.merge(vinculos,on=['municipio','año','trimestre'],validate='one_to_one')
+
+ # E3: agrupacion unica con conservacion del linaje.
+ s_ag = (
+     sv.groupby(
+         ["municipio", "año", "trimestre"],
+         as_index=False,
+         sort=True,
+         dropna=False,
+     )
+     .agg(
+         viviendas=("viviendas", "sum"),
+         ids_filas_bronce=(
+             "id_fila_bronce",
+             lambda x: json.dumps(
+                 sorted(x.astype(str).tolist()),
+                 ensure_ascii=False,
+             ),
+         ),
+     )
+ )
  for columna in ['origen_bronce','sha256_bronce','fecha_ingesta_utc','metodo_fecha_ingesta']:
   s_ag[columna]=sv[columna].iloc[0]
  s_ag['id_registro_oro']=['sniiv_trimestre:'+str(i) for i in range(len(s_ag))]

@@ -1,0 +1,16 @@
+{
+  "etapa": "despues",
+  "fecha_utc": "2026-11-28T02:46:06.935038+00:00",
+  "python": "3.13.15",
+  "sistema": "Windows-11-10.0.26200-SP0",
+  "cpu_logicas": 12,
+  "ram_total_mib": 15680.0,
+  "commit": "6b53c73cc76119991445919b12223e5a9f084913",
+  "repeticiones": 10,
+  "ejecuciones_exitosas": 10,
+  "ejecuciones_fallidas": 0,
+  "tiempo_promedio_s": 4.2037663,
+  "tiempo_mediana_s": 4.177412,
+  "memoria_promedio_mib": 129.83399,
+  "memoria_maxima_mib": 130.1602
+}

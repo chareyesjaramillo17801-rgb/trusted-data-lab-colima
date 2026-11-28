@@ -30,45 +30,193 @@ def _partir(df, razones):
  rechazados['motivo_rechazo'] = motivos.loc[malos]
  return validos, rechazados
 
+
+def _marcar(razones, mascara, motivo):
+    """Agrega motivos únicamente a los registros defectuosos."""
+    mascara = mascara.fillna(False).astype(bool)
+
+    for errores in razones.loc[mascara]:
+        errores.append(motivo)
+
+
+def _entero_valido(serie, minimo, maximo=None):
+    """Comprueba valores enteros, finitos y dentro del rango."""
+    numero = pd.to_numeric(serie, errors="coerce")
+
+    finito = numero.notna() & ~numero.isin(
+        [float("inf"), float("-inf")]
+    )
+
+    seguro = numero.where(finito)
+    valido = finito & seguro.mod(1).eq(0)
+    valido &= seguro.ge(minimo)
+
+    if maximo is not None:
+        valido &= seguro.le(maximo)
+
+    return valido.fillna(False)
+
+
+def _razones(df):
+    return pd.Series(
+        [[] for _ in range(len(df))],
+        index=df.index,
+        dtype=object,
+    )
+
+
 def validar_sniiv(df):
- faltan=set(COLUMNAS_SNIIV)-set(df.columns)
- if faltan: raise ValueError('Esquema SNIIV incompleto: '+str(sorted(faltan)))
- razones=pd.Series([[] for _ in range(len(df))],index=df.index,dtype=object)
- vistos=set()
- for i,r in df.iterrows():
-  x=razones.at[i]
-  anio=pd.to_numeric(r['año'],errors='coerce'); viv=pd.to_numeric(r['viviendas'],errors='coerce')
-  if pd.isna(anio) or anio!=int(anio) or not 2010<=anio<=2100: x.append('año inválido')
-  if r['mes'] not in MESES: x.append('mes inválido')
-  if r['estado']!='Colima': x.append('estado inválido')
-  if r['municipio'] not in MUNICIPIOS: x.append('municipio desconocido')
-  if pd.isna(r['segmento']) or not str(r['segmento']).strip(): x.append('segmento vacío')
-  if pd.isna(viv) or viv!=int(viv) or viv<0: x.append('viviendas inválidas')
-  if r['clave_estado']!='06': x.append('clave estatal inválida')
-  if r['municipio'] in MUNICIPIOS and str(r['clave_municipio'])!=MUNICIPIOS[r['municipio']]: x.append('clave municipal incongruente')
-  clave=tuple(str(r[c]) for c in ['año','mes','clave_municipio','segmento'])
-  if clave in vistos: x.append('clave dimensional duplicada')
-  vistos.add(clave)
- validos, rechazados=_partir(df,razones)
- if not validos.empty: ESQUEMA_SNIIV.validate(validos,lazy=True)
- return validos,rechazados
+    faltan = set(COLUMNAS_SNIIV) - set(df.columns)
+
+    if faltan:
+        raise ValueError(
+            "Esquema SNIIV incompleto: " + str(sorted(faltan))
+        )
+
+    razones = _razones(df)
+
+    _marcar(
+        razones,
+        ~_entero_valido(df["año"], 2010, 2100),
+        "año inválido",
+    )
+
+    _marcar(
+        razones,
+        ~df["mes"].isin(MESES),
+        "mes inválido",
+    )
+
+    _marcar(
+        razones,
+        ~df["estado"].eq("Colima").fillna(False),
+        "estado inválido",
+    )
+
+    municipio_valido = df["municipio"].isin(MUNICIPIOS)
+
+    _marcar(
+        razones,
+        ~municipio_valido,
+        "municipio desconocido",
+    )
+
+    segmento = df["segmento"].astype("string")
+
+    _marcar(
+        razones,
+        segmento.isna() | segmento.str.strip().eq(""),
+        "segmento vacío",
+    )
+
+    _marcar(
+        razones,
+        ~_entero_valido(df["viviendas"], 0),
+        "viviendas inválidas",
+    )
+
+    _marcar(
+        razones,
+        ~df["clave_estado"].eq("06").fillna(False),
+        "clave estatal inválida",
+    )
+
+    clave_esperada = df["municipio"].map(MUNICIPIOS)
+    clave_actual = df["clave_municipio"].astype("string")
+
+    _marcar(
+        razones,
+        municipio_valido
+        & ~clave_actual.eq(clave_esperada).fillna(False),
+        "clave municipal incongruente",
+    )
+
+    claves = df[
+        ["año", "mes", "clave_municipio", "segmento"]
+    ].astype(str)
+
+    _marcar(
+        razones,
+        claves.duplicated(keep="first"),
+        "clave dimensional duplicada",
+    )
+
+    validos, rechazados = _partir(df, razones)
+
+    if not validos.empty:
+        ESQUEMA_SNIIV.validate(validos, lazy=True)
+
+    return validos, rechazados
+
 
 def validar_shf(df):
- faltan=set(COLUMNAS_SHF)-set(df.columns)
- if faltan: raise ValueError('Esquema SHF incompleto: '+str(sorted(faltan)))
- razones=pd.Series([[] for _ in range(len(df))],index=df.index,dtype=object)
- vistos=set()
- for i,r in df.iterrows():
-  x=razones.at[i]; anio=pd.to_numeric(r['Año'],errors='coerce'); tri=pd.to_numeric(r['Trimestre'],errors='coerce'); indice=pd.to_numeric(r['Indice'],errors='coerce')
-  if pd.isna(anio) or anio!=int(anio) or not 2005<=anio<=2100: x.append('año inválido')
-  if pd.isna(tri) or tri!=int(tri) or not 1<=tri<=4: x.append('trimestre inválido')
-  if pd.isna(indice) or indice<=0: x.append('índice inválido')
-  if r['Estado']!='Colima': x.append('estado fuera del alcance')
-  if pd.notna(r['Municipio']) and r['Municipio'] not in MUNICIPIOS: x.append('municipio desconocido')
-  if pd.notna(r['Global']): x.append('categoría Global inesperada para nivel estatal/municipal')
-  clave=(str(r['Año']),str(r['Trimestre']),str(r['Municipio']))
-  if clave in vistos: x.append('clave dimensional duplicada')
-  vistos.add(clave)
- validos,rechazados=_partir(df,razones)
- if not validos.empty: ESQUEMA_SHF.validate(validos,lazy=True)
- return validos,rechazados
+    faltan = set(COLUMNAS_SHF) - set(df.columns)
+
+    if faltan:
+        raise ValueError(
+            "Esquema SHF incompleto: " + str(sorted(faltan))
+        )
+
+    razones = _razones(df)
+
+    _marcar(
+        razones,
+        ~_entero_valido(df["Año"], 2005, 2100),
+        "año inválido",
+    )
+
+    _marcar(
+        razones,
+        ~_entero_valido(df["Trimestre"], 1, 4),
+        "trimestre inválido",
+    )
+
+    indice = pd.to_numeric(df["Indice"], errors="coerce")
+
+    indice_valido = (
+        indice.notna()
+        & ~indice.isin([float("inf"), float("-inf")])
+        & indice.gt(0)
+    ).fillna(False)
+
+    _marcar(
+        razones,
+        ~indice_valido,
+        "índice inválido",
+    )
+
+    _marcar(
+        razones,
+        ~df["Estado"].eq("Colima").fillna(False),
+        "estado fuera del alcance",
+    )
+
+    _marcar(
+        razones,
+        df["Municipio"].notna()
+        & ~df["Municipio"].isin(MUNICIPIOS),
+        "municipio desconocido",
+    )
+
+    _marcar(
+        razones,
+        df["Global"].notna(),
+        "categoría Global inesperada para nivel estatal/municipal",
+    )
+
+    claves = df[
+        ["Año", "Trimestre", "Municipio"]
+    ].astype(str)
+
+    _marcar(
+        razones,
+        claves.duplicated(keep="first"),
+        "clave dimensional duplicada",
+    )
+
+    validos, rechazados = _partir(df, razones)
+
+    if not validos.empty:
+        ESQUEMA_SHF.validate(validos, lazy=True)
+
+    return validos, rechazados

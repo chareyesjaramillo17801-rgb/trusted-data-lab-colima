@@ -1,0 +1,31 @@
+fuente,caso,etapa,resultado,detalle
+SNIIV,anio_infinito,antes,EXCEPCION,OverflowError: cannot convert float infinity to integer
+SNIIV,anio_infinito,despues,RECHAZO_CORRECTO,año inválido
+SNIIV,viviendas_infinitas,antes,EXCEPCION,OverflowError: cannot convert float infinity to integer
+SNIIV,viviendas_infinitas,despues,RECHAZO_CORRECTO,viviendas inválidas
+SNIIV,viviendas_negativas,antes,RECHAZO_CORRECTO,viviendas inválidas
+SNIIV,viviendas_negativas,despues,RECHAZO_CORRECTO,viviendas inválidas
+SNIIV,viviendas_decimales,antes,RECHAZO_CORRECTO,viviendas inválidas
+SNIIV,viviendas_decimales,despues,RECHAZO_CORRECTO,viviendas inválidas
+SNIIV,estado_nulo,antes,EXCEPCION,TypeError: boolean value of NA is ambiguous
+SNIIV,estado_nulo,despues,RECHAZO_CORRECTO,estado inválido
+SNIIV,mes_nulo,antes,RECHAZO_CORRECTO,mes inválido
+SNIIV,mes_nulo,despues,RECHAZO_CORRECTO,mes inválido
+SNIIV,segmento_vacio,antes,RECHAZO_CORRECTO,segmento vacío
+SNIIV,segmento_vacio,despues,RECHAZO_CORRECTO,segmento vacío
+SNIIV,municipio_desconocido,antes,RECHAZO_CORRECTO,municipio desconocido
+SNIIV,municipio_desconocido,despues,RECHAZO_CORRECTO,municipio desconocido
+SNIIV,clave_municipal_nula,antes,RECHAZO_CORRECTO,clave municipal incongruente
+SNIIV,clave_municipal_nula,despues,RECHAZO_CORRECTO,clave municipal incongruente
+SHF,anio_infinito,antes,EXCEPCION,OverflowError: cannot convert float infinity to integer
+SHF,anio_infinito,despues,RECHAZO_CORRECTO,año inválido
+SHF,trimestre_infinito,antes,EXCEPCION,OverflowError: cannot convert float infinity to integer
+SHF,trimestre_infinito,despues,RECHAZO_CORRECTO,trimestre inválido
+SHF,trimestre_fuera_rango,antes,RECHAZO_CORRECTO,trimestre inválido
+SHF,trimestre_fuera_rango,despues,RECHAZO_CORRECTO,trimestre inválido
+SHF,indice_infinito,antes,DEFECTO_NO_CONTROLADO,
+SHF,indice_infinito,despues,RECHAZO_CORRECTO,índice inválido
+SHF,indice_negativo,antes,RECHAZO_CORRECTO,índice inválido
+SHF,indice_negativo,despues,RECHAZO_CORRECTO,índice inválido
+SHF,estado_nulo,antes,EXCEPCION,TypeError: boolean value of NA is ambiguous
+SHF,estado_nulo,despues,RECHAZO_CORRECTO,estado fuera del alcance
