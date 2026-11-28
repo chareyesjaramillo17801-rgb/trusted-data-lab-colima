@@ -1,4 +1,4 @@
-﻿# Entrega E3 - TRUSTED DATA LAB
+# Entrega E3 - TRUSTED DATA LAB
 
 ## Ficha del proyecto
 
@@ -157,8 +157,8 @@ Para iniciar el dashboard:
 
 - Reproduccion local exacta: 772 registros.
 - Integridad del paquete: 10 archivos verificados.
-- Publicacion remota: pendiente.
-- GitHub Actions: pendiente de verificacion E3.
+- Publicacion inicial realizada; correccion final pendiente.
+- GitHub Actions: fallo inicial documentado; nueva ejecucion pendiente.
 - Clon independiente: pendiente.
 - Tag e3: pendiente.
 - Sello TDL: solicitud preparada, no otorgado.
@@ -166,3 +166,28 @@ Para iniciar el dashboard:
 La tasa de ejecuciones programadas exitosas en la
 ventana evaluada fue de 92.86%. No acredita por si
 misma el requisito de disponibilidad del 95%.
+
+## Verificacion previa al cierre definitivo
+
+La version E3 fue enviada inicialmente a GitHub,
+pero el workflow de calidad detecto una diferencia
+de integridad en la fuente SNIIV.
+
+El defecto DEF-E3-003 fue corregido y verificado
+en Windows y Docker Linux con Python 3.11.18.
+
+- 63 huellas SHA-256 verificadas.
+- 55 pruebas aprobadas y cero fallidas.
+- Cobertura integral del 68.07%.
+- Reproduccion exacta de 772 registros.
+- Cero secretos detectados por Gitleaks.
+- Cero vulnerabilidades conocidas segun pip-audit.
+
+Evidencias:
+
+- [Defecto DEF-E3-003](calidad/DEF-E3-003.md)
+- [Verificacion Linux](../../resultados/calidad_e3/verificacion_linux_e3.log)
+- [Seguridad final](calidad/SEGURIDAD_E3.md)
+
+La correccion sigue pendiente de publicacion y
+confirmacion mediante GitHub Actions.

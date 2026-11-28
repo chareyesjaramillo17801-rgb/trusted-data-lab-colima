@@ -1,4 +1,4 @@
-﻿# E3 - Evaluacion de cobertura de pruebas
+# E3 - Evaluacion de cobertura de pruebas
 
 Fecha: 2026-11-28.
 
@@ -16,7 +16,7 @@ requisito del Sello TRUSTED DATA LAB.
 | Integracion del pipeline | 1013 | 355 | 35.04% |
 | Integracion completa E3 | 1013 | 872 | 86.08% |
 
-## Resultado actual
+## Resultado historico: cobertura del pipeline
 
 - Pruebas automatizadas: 41.
 - Pruebas aprobadas: 41.
@@ -49,7 +49,7 @@ en su interaccion con Pyparsing.
 La cobertura mide sentencias ejecutadas, no todas
 las ramas ni todos los escenarios posibles.
 
-El alcance de la medicion es el paquete pipeline.
+El alcance de esta medicion historica es el paquete pipeline.
 No incluye dashboard ni extractores.
 
 La reproduccion desde un clon independiente
@@ -160,4 +160,25 @@ Evidencia: resultados/calidad_e3/cobertura_final.json.
 Ruff: aprobado.
 pip-audit: sin vulnerabilidades conocidas.
 
-La medicion remota mediante GitHub Actions sigue pendiente.
+La primera ejecucion remota E3 fallo por DEF-E3-003.
+
+## Verificacion multiplataforma de la correccion
+
+| Indicador | CI inicial | Windows corregido | Docker Linux corregido |
+|---|---:|---:|---:|
+| Pruebas aprobadas | 52 | 55 | 55 |
+| Pruebas fallidas | 3 | 0 | 0 |
+| Cobertura | 59.45% | 68.07% | 68.07% |
+
+La correccion preserva la integridad de la fuente Bronce.
+No se redujo el umbral de cobertura ni se excluyeron pruebas.
+
+La simulacion Linux utilizo Python 3.11.18 y concluyo
+con codigo de salida 0.
+
+Evidencias:
+
+- [DEF-E3-003](DEF-E3-003.md)
+- [Registro Linux](../../../resultados/calidad_e3/verificacion_linux_e3.log)
+
+La confirmacion remota de la correccion sigue pendiente.

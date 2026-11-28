@@ -1,4 +1,4 @@
-﻿# Relatoria E3 - Observatorio inmobiliario de Colima
+# Relatoria E3 - Observatorio inmobiliario de Colima
 
 **Proyecto:** TRUSTED DATA LAB.
 **Modalidad:** individual.
@@ -82,11 +82,15 @@ temporal limitan la interpretacion inferencial.
 
 **Calidad de Software:** se aprobaron 55 pruebas
 automatizadas y se alcanzo una cobertura integral
-del 68.07%. Ruff no reporto errores y pip-audit no
+del 68.07% en Windows y Linux. Ruff no reporto errores y pip-audit no
 identifico vulnerabilidades conocidas. Gitleaks no
 detecto secretos. Se elaboraron autoevaluaciones
 MoProSoft y CMMI, una retrospectiva PSP y una
 solicitud de evaluacion del Sello TDL.
+
+El defecto DEF-E3-003 de integridad Bronce fue corregido
+y verificado en Docker Linux. La confirmacion remota
+de la correccion permanece pendiente.
 
 ## 6. Donde se encuentran las evidencias?
 
@@ -95,6 +99,7 @@ solicitud de evaluacion del Sello TDL.
 - [Datasets](../data/publicacion/e3/)
 - [Analisis multivariado](E3/estadistica/ANALISIS_MULTIVARIADO.md)
 - [Cobertura](E3/calidad/COBERTURA.md)
+- [Defecto DEF-E3-003](E3/calidad/DEF-E3-003.md)
 - [Auditoria](E3/calidad/RESPUESTA_AUDITORIA.md)
 - [Retrospectiva PSP](E3/calidad/RETROSPECTIVA_PSP.md)
 - [Solicitud del Sello TDL](E3/calidad/SOLICITUD_SELLO_TDL.md)

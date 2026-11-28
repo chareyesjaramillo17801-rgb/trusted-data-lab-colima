@@ -51,3 +51,6 @@ tests/test_linaje_analitico_e2.py -text
 tests/test_publicacion_e3.py -text
 tests/test_robustez_e3.py -text
 tests/test_structure.py -text
+
+# Preservacion de fuentes originales Bronce
+data/bronce/** -text

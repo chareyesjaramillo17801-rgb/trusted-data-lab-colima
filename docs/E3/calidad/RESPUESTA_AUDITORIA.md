@@ -1,4 +1,4 @@
-﻿# E3 - Respuesta a la auditoría cruzada recibida
+# E3 - Respuesta a la auditoría cruzada recibida
 
 Fecha de recepción y revisión: 2026-11-28.
 
@@ -21,7 +21,7 @@ https://github.com/Leslie581/tdl-turistico-colima/blob/main/docs/E2/auditoria-cr
 La auditoría fue realizada sobre una versión anterior a E3.
 Los hallazgos se conservan con sus identificadores originales.
 
-## Matriz de respuesta y seguimiento
+## Matriz inicial de respuesta y seguimiento
 
 | ID | Severidad | Acción requerida | Evidencia inicial | Estado |
 |---|---|---|---|---|
@@ -47,7 +47,7 @@ Un hallazgo solo pasará a CERRADO cuando:
 
 ## Observaciones
 
-El resultado de cobertura actual es 28% para el paquete
+El resultado inicial de cobertura era 28% para el paquete
 pipeline, con 24 pruebas automatizadas aprobadas.
 
 La ausencia de hallazgos críticos en la auditoría E2
@@ -70,6 +70,19 @@ Corte: 28 de noviembre de 2026.
 | IN-07 | Diccionario ampliado de siete productos y 113 campos | resultados/calidad_e3/diccionario_oro_ampliado.csv | Atendido localmente |
 | IN-08 | Reconstruccion retrospectiva de tiempos y defectos PSP | RETROSPECTIVA_PSP.md y calidad/psp-*.csv | Parcialmente atendido |
 | IN-09 | Escaneo Gitleaks, workflow de seguridad y restauracion de protecciones Streamlit | SEGURIDAD_E3.md | Pendiente CI y recuperacion independiente |
+
+## Verificacion adicional del 28 de noviembre
+
+- IN-05: 55 pruebas aprobadas en Windows y Docker Linux,
+  cobertura de 68.07% y reproduccion exacta de 772 registros.
+  Confirmacion remota pendiente.
+- IN-08: siete defectos documentados. El tiempo de correccion
+  individual y el review yield formal siguen sin acreditarse.
+- IN-09: Gitleaks no detecto secretos en 86 commits ni en
+  la copia candidata. CI y recuperacion independiente pendientes.
+
+El defecto DEF-E3-003 corresponde a E3 y no modifica
+el conteo original de hallazgos de la auditoria recibida.
 
 ## Balance
 

@@ -1,4 +1,4 @@
-﻿# Retrospectiva PSP - E0 a E3
+# Retrospectiva PSP - E0 a E3
 
 Proyecto: Observatorio inmobiliario de Colima.
 Modalidad: individual.
@@ -18,8 +18,9 @@ de las pruebas automatizadas.
 | E0 | 8.25 | 495 |
 | E1 | 8 | 480 |
 | E2 | 6 | 360 |
-| E3 | Pendiente de cierre | Pendiente |
+| E3 (corte 13:03) | 6.05 | 363 |
 | Subtotal E0-E2 | 22.25 | 1335 |
+| Total provisional E0-E3 | 28.30 | 1698 |
 
 Los tiempos de E0, E1 y E2 son estimaciones
 retrospectivas. No fueron medidos con cronometro.
@@ -38,23 +39,23 @@ planeado y tiempo ejecutado.
 |---|---:|
 | E1 | 7 |
 | E2 | 12 |
-| E3 | 52 |
+| E3 | 55 |
 
 En E3 se alcanzo una cobertura ampliada de
-68.58%, considerando pipeline y extractores.
+68.07%, considerando pipeline y extractores.
 
 El objetivo minimo de 60% fue superado
-por 8.58 puntos porcentuales.
+por 8.07 puntos porcentuales.
 
 ## 4. Defectos introducidos y removidos
 
-Se consolidaron seis registros documentales
+Se consolidaron siete registros documentales
 de defectos o grupos de incumplimientos:
 
 - E0: dos defectos.
 - E1: dos registros retrospectivos.
 - E2: sin conteo PSP verificable.
-- E3: dos registros.
+- E3: tres registros.
 
 La ausencia de registros E2 no significa
 que no hayan existido defectos.
@@ -73,6 +74,7 @@ evidencias originales.
 | Optimizacion | Alteracion de tipos numericos | Restaurar tipos tras validacion |
 | Analisis estatico | Incumplimientos de estilo | Aplicar Ruff y verificar |
 | Pruebas | Cobertura insuficiente | Incorporar pruebas de integracion |
+| Configuracion Git | Alteracion de integridad Bronce | Preservar bytes originales y verificar SHA256 |
 
 La cobertura insuficiente se registra como
 una brecha del proceso y no como un defecto
@@ -131,6 +133,7 @@ reproduccion y una puerta de cobertura.
 - docs/relatoria-E1.md
 - docs/relatoria-E2.md
 - docs/E3/DEF-E3-001.md
+- docs/E3/calidad/DEF-E3-003.md
 - docs/E3/calidad/COBERTURA.md
 - resultados/calidad_e3/cobertura_ampliada.json
 
