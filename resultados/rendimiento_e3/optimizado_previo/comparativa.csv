@@ -1,0 +1,8 @@
+﻿indicador,unidad,antes,despues,reduccion_porcentual
+tiempo_promedio_s,segundos,4.8802581,4.2037663,13.8618
+tiempo_mediana_s,segundos,4.8820265,4.177412,14.4328
+memoria_promedio_mib,MiB,130.12617,129.83399,0.2245
+memoria_maxima_mib,MiB,130.9844,130.1602,0.6292
+ejecuciones_fallidas,ejecuciones,0.0,0.0,
+excepciones_sinteticas,casos,6.0,0.0,100.0
+casos_sinteticos_no_resueltos,casos,7.0,0.0,100.0

@@ -1,7 +1,7 @@
-from pathlib import Path
 from collections import Counter
-from openpyxl import load_workbook
+from pathlib import Path
 
+from openpyxl import load_workbook
 
 ARCHIVO = Path(
     "data/bronce/shf/Indice_SHF_datos_abiertos_2_trim_2026.xlsx"

@@ -1,0 +1,14 @@
+{
+  "ejecutado_utc": "2026-11-28T03:32:20.809386+00:00",
+  "origen_sniiv": "data\\bronce\\sniiv_registro\\registro_20261127T215744Z.json",
+  "origen_shf": "data\\bronce\\shf\\Indice_SHF_datos_abiertos_2_trim_2026.xlsx",
+  "sniiv_entrada": 2140,
+  "sniiv_validos": 2140,
+  "sniiv_rechazados": 0,
+  "shf_colima_entrada": 258,
+  "shf_validos": 258,
+  "shf_rechazados": 0,
+  "oro_comparaciones": 131,
+  "linaje_e2": "por fila para SNIIV, SHF y comparacion; ver docs/E2/LINAJE.md",
+  "nota": "No se imputan nulos estructurales ni se mezclan granularidades."
+}

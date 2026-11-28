@@ -1,5 +1,4 @@
-
-name: E1 y E2 calidad
+name: E1 E2 y E3 calidad
 
 on:
   push:
@@ -25,32 +24,47 @@ jobs:
 
       - name: Instalar dependencias
         run: |
-          python -m pip install -r requirements-e1.txt pip-audit
+          python -m pip install -r requirements-e3.txt pip-audit
 
       - name: Linter Ruff
-        run: python -m ruff check pipeline tests
+        run: python -m ruff check pipeline extractores tests
 
-      - name: Auditoría de dependencias
-        run: python -m pip_audit -r requirements-e1.txt
+      - name: Auditoria de dependencias
+        run: python -m pip_audit -r requirements-e3.txt
 
       - name: Ejecutar pipeline Bronce-Plata-Oro
         run: python -m pipeline.ejecutar
 
-      - name: Generar modelos y linaje analítico E2
+      - name: Generar modelos y linaje analitico E2
         run: python -m pipeline.ejecutar_analisis
 
-      - name: Ejecutar pruebas automatizadas
-        run: python -m pytest -q
+      - name: Preparar directorio de evidencias
+        run: mkdir -p resultados/calidad_ci
 
-      - name: Restaurar linaje analítico tras las pruebas
+      - name: Ejecutar pruebas y puerta de cobertura
+        run: |
+          python -m pytest -q \
+            --cov=pipeline \
+            --cov=extractores \
+            --cov-fail-under=60 \
+            --cov-report=term-missing \
+            --cov-report=json:resultados/calidad_ci/cobertura.json \
+            --cov-report=html:resultados/calidad_ci/cobertura_html \
+            --junitxml=resultados/calidad_ci/pruebas.xml
+
+      - name: Restaurar linaje analitico tras las pruebas
         run: python -m pipeline.linaje_analitico_e2
+
+      - name: Verificar reproduccion fija E3
+        run: python -m pipeline.reproducir_e3
 
       - name: Publicar artefactos de calidad
         uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: e1-e2-reporte-calidad
+          name: e1-e2-e3-reporte-calidad
           path: |
+            resultados/calidad_ci/
             data/oro/reporte_calidad.json
             data/oro/comparacion_modelos.csv
             data/oro/diagnostico_series.json

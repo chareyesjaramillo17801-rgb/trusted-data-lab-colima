@@ -1,9 +1,8 @@
 
 import json
 import unicodedata
-from pathlib import Path
 from collections import Counter
-
+from pathlib import Path
 
 CARPETA = Path("data/bronce/sniiv_registro")
 
@@ -52,10 +51,10 @@ def main():
     archivos = sorted(
         (
             archivo
-            for archivo in CARPETA.glob("*.json")
+            for archivo in CARPETA.glob("registro_*.json")
             if not archivo.name.endswith(".metadata.json")
         ),
-        key=lambda archivo: archivo.name,
+        key=lambda archivo: archivo.stem.removeprefix("registro_").removesuffix("Z").ljust(21, "0"),
         reverse=True
     )
 
@@ -82,7 +81,7 @@ def main():
     columnas = sorted({
         columna
         for registro in registros
-        for columna in registro.keys()
+        for columna in registro
     })
 
     print(f"\nTotal de registros: {len(registros)}")

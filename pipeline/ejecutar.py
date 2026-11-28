@@ -55,7 +55,7 @@ def principal():
  if not archivos: raise FileNotFoundError('Sin capturas JSON SNIIV')
  shfs=sorted((bronce/'shf').glob('*.xlsx'))
  if not shfs: raise FileNotFoundError('Sin Excel SHF')
- origen_sniiv=archivos[-1]; origen_shf=shfs[-1]
+ origen_sniiv=max(archivos, key=lambda p: p.stem.removeprefix('registro_').removesuffix('Z').ljust(21, '0')); origen_shf=shfs[-1]
  raw=json.loads(origen_sniiv.read_text(encoding='utf-8'))
  if not isinstance(raw,list): raise TypeError('SNIIV no es lista')
  sniiv=normalizar_columnas_texto(agregar_linaje(pd.DataFrame(raw),origen_sniiv,[f'sniiv:{i}' for i in range(len(raw))]),['mes','estado','municipio','segmento','clave_municipio','clave_estado'])
@@ -63,7 +63,7 @@ def principal():
  sniiv['clave_estado']=sniiv['clave_estado'].astype('string').str.zfill(2)
  sniiv['clave_municipio']=sniiv['clave_municipio'].astype('string').str.zfill(3)
  sv,sr=validar_sniiv(sniiv)
- shf=pd.read_excel(origen_shf)
+ shf=pd.read_excel(origen_shf, engine="calamine")
 
  # E3: filtrado temprano, conservando el linaje original.
  shf=normalizar_columnas_texto(shf,['Estado'])

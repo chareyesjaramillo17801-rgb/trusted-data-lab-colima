@@ -1,0 +1,13 @@
+﻿municipio,variable,pares_consecutivos,autocorrelacion_lag1
+Manzanillo,log_viviendas,59,0.21427781183235936
+Manzanillo,indice_shf,59,0.9998161197815123
+Manzanillo,variacion_anual_indice,59,0.9464081640776064
+Manzanillo,log_variacion_viviendas,59,-0.0525946367610642
+Manzanillo,proporcion_media,59,0.04942723470985877
+Manzanillo,concentracion_hhi,59,0.4043221699162425
+Villa de Álvarez,log_viviendas,61,0.3500767018917331
+Villa de Álvarez,indice_shf,61,0.9998284136377853
+Villa de Álvarez,variacion_anual_indice,61,0.9441502020189773
+Villa de Álvarez,log_variacion_viviendas,61,0.10260474911748849
+Villa de Álvarez,proporcion_media,61,0.3387239593829512
+Villa de Álvarez,concentracion_hhi,61,0.16576853031403507

@@ -13,3 +13,17 @@ data/oro/*
 
 data/cuarentena/*
 !data/cuarentena/.gitkeep
+
+# Archivos temporales de pruebas
+.coverage
+.coverage.*
+htmlcov/
+
+# Reportes HTML regenerables
+resultados/calidad_e3/cobertura_html/
+resultados/calidad_e3/cobertura_ampliada_html/
+resultados/calidad_ci/
+
+# Perfiles y respaldos locales
+*.prof
+*.bak

@@ -1,0 +1,11 @@
+﻿clave_municipio,municipio,meses_esperados,meses_observados,meses_sin_registro,cobertura_pct
+001,Armeria,200,35,165,17.5
+002,Colima,200,197,3,98.5
+003,Comala,200,27,173,13.5
+004,Coquimatlan,200,59,141,29.5
+005,Cuauhtemoc,200,35,165,17.5
+006,Ixtlahuacan,200,0,200,0.0
+007,Manzanillo,200,168,32,84.0
+008,Minatitlan,200,0,200,0.0
+009,Tecoman,200,128,72,64.0
+010,Villa de Alvarez,200,200,0,100.0

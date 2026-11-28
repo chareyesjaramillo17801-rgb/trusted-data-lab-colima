@@ -1,0 +1,30 @@
+{
+  "original": {
+    "n": 123,
+    "variables": 6,
+    "asimetria_mardia": 42.43915075964735,
+    "chi_cuadrada": 870.0025905727706,
+    "grados_libertad": 56.0,
+    "p_asimetria": 2.048136217456531e-146,
+    "curtosis_mardia": 87.85335998467555,
+    "curtosis_esperada": 48,
+    "z_curtosis": 22.55547023187946,
+    "p_curtosis": 1.1867123052517024e-112,
+    "atipicos_potenciales": 7,
+    "umbral_mahalanobis": 14.44937533544792
+  },
+  "transformada": {
+    "n": 123,
+    "variables": 6,
+    "asimetria_mardia": 16.5678921402768,
+    "chi_cuadrada": 339.6417888756744,
+    "grados_libertad": 56.0,
+    "p_asimetria": 3.127046842915165e-42,
+    "curtosis_mardia": 62.98220126127702,
+    "curtosis_esperada": 48,
+    "z_curtosis": 8.479350164871974,
+    "p_curtosis": 2.2645517427082288e-17,
+    "atipicos_potenciales": 11,
+    "umbral_mahalanobis": 14.44937533544792
+  }
+}

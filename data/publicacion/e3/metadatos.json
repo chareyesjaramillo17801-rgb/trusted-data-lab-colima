@@ -1,0 +1,61 @@
+{
+  "titulo": "Observatorio inmobiliario de Colima",
+  "version": "1.0.0-e3",
+  "generado_utc": "2026-11-28T03:03:56.629718+00:00",
+  "region": "Colima, Mexico",
+  "estado": "Version candidata E3 para publicacion en GitHub",
+  "datasets": [
+    {
+      "nombre": "registros_trimestrales",
+      "fuente": "SEDATU / SNIIV / RUV",
+      "filas": 383,
+      "columnas": 10,
+      "duplicados": 0,
+      "nulos": 0,
+      "nulos_estructurales": 0,
+      "completitud_bruta_pct": 100.0,
+      "completitud_aplicable_pct": 100.0,
+      "clave": [
+        "municipio",
+        "año",
+        "trimestre"
+      ],
+      "sha256_origen": "ac7ff1fa9fe5211925a972ea5e890379d7d4b1821684a8c3b128f2643e26ff7c"
+    },
+    {
+      "nombre": "indice_shf_colima",
+      "fuente": "Sociedad Hipotecaria Federal",
+      "filas": 258,
+      "columnas": 15,
+      "duplicados": 0,
+      "nulos": 344,
+      "nulos_estructurales": 344,
+      "completitud_bruta_pct": 91.1111,
+      "completitud_aplicable_pct": 100.0,
+      "clave": [
+        "Estado",
+        "Municipio",
+        "Año",
+        "Trimestre"
+      ],
+      "sha256_origen": "5d89adf73355dd105ee24a97c722ffe52bcbde03de12733c7c92e6fe10a3ce69"
+    },
+    {
+      "nombre": "comparacion_municipal",
+      "fuente": "SNIIV y SHF",
+      "filas": 131,
+      "columnas": 16,
+      "duplicados": 0,
+      "nulos": 0,
+      "nulos_estructurales": 0,
+      "completitud_bruta_pct": 100.0,
+      "completitud_aplicable_pct": 100.0,
+      "clave": [
+        "municipio",
+        "año",
+        "trimestre"
+      ],
+      "sha256_origen": "4649c7fd1ae52b11068453c3d1c39fbaec5a171a88c1e7d872f62d21208b0499"
+    }
+  ]
+}

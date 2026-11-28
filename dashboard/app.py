@@ -67,7 +67,7 @@ def preparar_datos():
 preparar_datos()
 
 st.title('🏠 Observatorio inmobiliario de Colima')
-st.caption('TRUSTED DATA LAB · E1 · Datos públicos SNIIV y SHF · Resultados exploratorios, no avalúos ni precios de renta')
+st.caption('TRUSTED DATA LAB · E1 / E2 / E3 · Datos públicos SNIIV y SHF · Resultados exploratorios, no avalúos ni precios de renta')
 
 @st.cache_data(show_spinner=False)
 def csv(name):
@@ -267,3 +267,9 @@ else:
                 st.warning('No está disponible el producto SHF.')
 
 st.caption('Fuente: productos generados localmente por el pipeline del repositorio. Los archivos Oro se regeneran antes de abrir el tablero.')
+
+
+# --- E3: analisis multivariado ---
+from dashboard.seccion_e3 import mostrar_e3
+
+mostrar_e3()

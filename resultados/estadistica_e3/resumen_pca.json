@@ -1,0 +1,29 @@
+{
+  "observaciones": 123,
+  "variables": [
+    "viviendas",
+    "indice_shf",
+    "variacion_anual_indice",
+    "log_variacion_viviendas",
+    "proporcion_media",
+    "concentracion_hhi"
+  ],
+  "normalidad": {
+    "n": 123,
+    "variables": 6,
+    "asimetria_mardia": 16.124819022034604,
+    "chi_cuadrada": 330.55878995170934,
+    "grados_libertad": 56.0,
+    "p_asimetria": 1.4185740590571892e-40,
+    "curtosis_mardia": 59.86936350476297,
+    "curtosis_esperada": 48,
+    "z_curtosis": 6.717603617511329,
+    "p_curtosis": 1.847373968364818e-11,
+    "atipicos_potenciales": 8,
+    "umbral_mahalanobis": 14.44937533544792
+  },
+  "varianza_pc1_pct": 46.428632115694526,
+  "varianza_pc2_pct": 23.55314567614396,
+  "varianza_pc1_pc2_pct": 69.98177779183848,
+  "componentes_para_80_pct": 3
+}

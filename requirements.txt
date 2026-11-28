@@ -9,3 +9,5 @@ shapely>=2,<3
 streamlit>=1.40,<2
 folium>=0.20,<2
 streamlit-folium>=0.27,<1
+python-calamine==0.10.0
+altair==6.3.0

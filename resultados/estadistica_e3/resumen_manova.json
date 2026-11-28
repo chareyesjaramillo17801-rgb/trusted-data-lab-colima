@@ -1,0 +1,65 @@
+{
+  "observaciones": 123,
+  "variables": [
+    "viviendas",
+    "indice_shf",
+    "variacion_anual_indice",
+    "log_variacion_viviendas",
+    "proporcion_media",
+    "concentracion_hhi"
+  ],
+  "formula": "viviendas + indice_shf + variacion_anual_indice + log_variacion_viviendas + proporcion_media + concentracion_hhi ~ C(municipio)",
+  "alfa": 0.05,
+  "pillai": {
+    "valor": 0.2918545428200088,
+    "f": 7.968025642156539,
+    "p": 3.3194778998076196e-07
+  },
+  "wilks": {
+    "valor": 0.7081454571799912,
+    "f": 7.96802564215654,
+    "p": 3.3194778998075576e-07
+  },
+  "diagnosticos_por_grupo": {
+    "Manzanillo": {
+      "observaciones": 61,
+      "normalidad": {
+        "n": 61,
+        "variables": 6,
+        "asimetria_mardia": 13.98776885275082,
+        "chi_cuadrada": 142.2089833363,
+        "grados_libertad": 56.0,
+        "p_asimetria": 1.9309055115684866e-09,
+        "curtosis_mardia": 52.22719720300754,
+        "curtosis_esperada": 48,
+        "z_curtosis": 1.684813422982029,
+        "p_curtosis": 0.09202457432771832
+      },
+      "rango_covarianza": 6
+    },
+    "Villa de Álvarez": {
+      "observaciones": 62,
+      "normalidad": {
+        "n": 62,
+        "variables": 6,
+        "asimetria_mardia": 12.308781718047692,
+        "chi_cuadrada": 127.19074441982616,
+        "grados_libertad": 56.0,
+        "p_asimetria": 1.8553000224750695e-07,
+        "curtosis_mardia": 50.653625085198755,
+        "curtosis_esperada": 48,
+        "z_curtosis": 1.0662763988444568,
+        "p_curtosis": 0.2862987150735524
+      },
+      "rango_covarianza": 6
+    }
+  },
+  "interpretacion": "Exploratoria",
+  "limitaciones": [
+    "Normalidad multivariada rechazada.",
+    "Dependencia temporal entre trimestres.",
+    "Observaciones repetidas por municipio.",
+    "Valores p nominales, no concluyentes.",
+    "No se establece causalidad."
+  ]
+}

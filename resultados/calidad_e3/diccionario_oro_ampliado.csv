@@ -1,0 +1,114 @@
+﻿producto,campo,tipo_observado,descripcion,registros,nulos
+comparacion_modelos.csv,municipio,object,Municipio al que corresponde la observacion,8,0
+comparacion_modelos.csv,modelo,object,Modelo estadistico utilizado,8,0
+comparacion_modelos.csv,periodos_entrenamiento,int64,Cantidad de periodos de entrenamiento,8,0
+comparacion_modelos.csv,periodos_prueba,int64,Cantidad de periodos de evaluacion,8,0
+comparacion_modelos.csv,mae,float64,Error absoluto medio,8,0
+comparacion_modelos.csv,rmse,float64,Raiz del error cuadratico medio,8,0
+comparacion_modelos.csv,mape,float64,Error porcentual absoluto medio,8,0
+comparacion_modelos.csv,error,float64,Mensaje de error cuando falla un modelo,8,8
+comparacion_modelos.csv,ids_bronce_entrenamiento,object,Identificadores Bronce del entrenamiento,8,0
+comparacion_modelos.csv,ids_bronce_prueba,object,Identificadores Bronce de la evaluacion,8,0
+comparacion_modelos.csv,origen_bronce,object,Archivo de procedencia de los datos,8,0
+comparacion_modelos.csv,sha256_bronce,object,Huella SHA-256 del archivo fuente,8,0
+comparacion_modelos.csv,fecha_ingesta_utc,object,Fecha de ingesta o referencia temporal disponible,8,0
+comparacion_modelos.csv,metodo_fecha_ingesta,object,Metodo utilizado para obtener la fecha de ingesta,8,0
+comparacion_modelos.csv,cantidad_registros_shf,int64,Cantidad de registros SHF asociados,8,0
+comparacion_modelos.csv,tipo_linaje,object,Tipo de relacion de procedencia,8,0
+comparacion_municipal.parquet,municipio,object,Municipio al que corresponde la observacion,131,0
+comparacion_municipal.parquet,año,int64,Anio calendario de la observacion,131,0
+comparacion_municipal.parquet,trimestre,int64,Trimestre calendario entre 1 y 4,131,0
+comparacion_municipal.parquet,viviendas,int64,Cantidad de registros de vivienda SNIIV,131,0
+comparacion_municipal.parquet,ids_filas_bronce,object,Identificadores de filas fuente agregadas,131,0
+comparacion_municipal.parquet,origen_bronce_sniiv,object,Archivo de procedencia de los datos - fuente SNIIV,131,0
+comparacion_municipal.parquet,sha256_bronce_sniiv,object,Huella SHA-256 del archivo fuente - fuente SNIIV,131,0
+comparacion_municipal.parquet,fecha_ingesta_utc_sniiv,object,Fecha de ingesta o referencia temporal disponible - fuente SNIIV,131,0
+comparacion_municipal.parquet,metodo_fecha_ingesta_sniiv,object,Metodo utilizado para obtener la fecha de ingesta - fuente SNIIV,131,0
+comparacion_municipal.parquet,id_registro_oro,object,Identificador del registro derivado,131,0
+comparacion_municipal.parquet,indice_shf,float64,Indice SHF de precios de vivienda en puntos,131,0
+comparacion_municipal.parquet,id_fila_bronce,object,Identificador de fila en la fuente Bronce,131,0
+comparacion_municipal.parquet,origen_bronce_shf,object,Archivo de procedencia de los datos - fuente SHF,131,0
+comparacion_municipal.parquet,sha256_bronce_shf,object,Huella SHA-256 del archivo fuente - fuente SHF,131,0
+comparacion_municipal.parquet,fecha_ingesta_utc_shf,object,Fecha de ingesta o referencia temporal disponible - fuente SHF,131,0
+comparacion_municipal.parquet,metodo_fecha_ingesta_shf,object,Metodo utilizado para obtener la fecha de ingesta - fuente SHF,131,0
+diagnostico_ampliado.csv,municipio,object,Municipio al que corresponde la observacion,2,0
+diagnostico_ampliado.csv,modelo_elegido,object,Modelo seleccionado para el pronostico,2,0
+diagnostico_ampliado.csv,mae_validacion,float64,Error absoluto medio de validacion,2,0
+diagnostico_ampliado.csv,observaciones,int64,Cantidad de observaciones analizadas,2,0
+diagnostico_ampliado.csv,adf_p_nivel,float64,Valor p de ADF sobre la serie original,2,0
+diagnostico_ampliado.csv,adf_p_primera_diferencia,float64,Valor p de ADF sobre primeras diferencias,2,0
+diagnostico_ampliado.csv,ljung_box_p_residuos,float64,Valor p de Ljung-Box sobre residuos,2,0
+diagnostico_ampliado.csv,descomposicion_tendencia_final,float64,Valor final de la tendencia estimada,2,0
+diagnostico_ampliado.csv,descomposicion_estacional_ultimo,float64,Ultimo componente estacional estimado,2,0
+diagnostico_ampliado.csv,residuos_desviacion,float64,Desviacion estandar de residuos,2,0
+diagnostico_ampliado.csv,ids_bronce_entrenamiento,object,Identificadores Bronce del entrenamiento,2,0
+diagnostico_ampliado.csv,ids_bronce_prueba,object,Identificadores Bronce de la evaluacion,2,0
+diagnostico_ampliado.csv,origen_bronce,object,Archivo de procedencia de los datos,2,0
+diagnostico_ampliado.csv,sha256_bronce,object,Huella SHA-256 del archivo fuente,2,0
+diagnostico_ampliado.csv,fecha_ingesta_utc,object,Fecha de ingesta o referencia temporal disponible,2,0
+diagnostico_ampliado.csv,metodo_fecha_ingesta,object,Metodo utilizado para obtener la fecha de ingesta,2,0
+diagnostico_ampliado.csv,cantidad_registros_shf,int64,Cantidad de registros SHF asociados,2,0
+diagnostico_ampliado.csv,tipo_linaje,object,Tipo de relacion de procedencia,2,0
+indice_shf_colima.parquet,Consecutivo,int64,Identificador consecutivo de la fuente SHF,258,0
+indice_shf_colima.parquet,Global,object,Campo original SHF de alcance global,258,258
+indice_shf_colima.parquet,Estado,object,Entidad federativa,258,0
+indice_shf_colima.parquet,Municipio,object,Municipio al que corresponde la observacion,258,86
+indice_shf_colima.parquet,Trimestre,int64,Trimestre calendario entre 1 y 4,258,0
+indice_shf_colima.parquet,Año,int64,Anio calendario de la observacion,258,0
+indice_shf_colima.parquet,Indice,float64,Indice SHF de precios de vivienda en puntos,258,0
+indice_shf_colima.parquet,origen_bronce,object,Archivo de procedencia de los datos,258,0
+indice_shf_colima.parquet,sha256_bronce,object,Huella SHA-256 del archivo fuente,258,0
+indice_shf_colima.parquet,fecha_ingesta_utc,object,Fecha de ingesta o referencia temporal disponible,258,0
+indice_shf_colima.parquet,metodo_fecha_ingesta,object,Metodo utilizado para obtener la fecha de ingesta,258,0
+indice_shf_colima.parquet,id_fila_bronce,object,Identificador de fila en la fuente Bronce,258,0
+indice_shf_colima.parquet,nivel_geografico,object,Nivel geografico de la observacion,258,0
+indice_shf_colima.parquet,fecha,datetime64[ns],Fecha de referencia del periodo,258,0
+indice_shf_colima.parquet,id_registro_oro,object,Identificador del registro derivado,258,0
+pronosticos_exploratorios.csv,municipio,object,Municipio al que corresponde la observacion,8,0
+pronosticos_exploratorios.csv,periodo,object,Periodo temporal del pronostico,8,0
+pronosticos_exploratorios.csv,modelo,object,Modelo estadistico utilizado,8,0
+pronosticos_exploratorios.csv,pronostico,float64,Valor futuro estimado del indice SHF,8,0
+pronosticos_exploratorios.csv,banda_inferior_aproximada,float64,Limite inferior aproximado del pronostico,8,0
+pronosticos_exploratorios.csv,banda_superior_aproximada,float64,Limite superior aproximado del pronostico,8,0
+pronosticos_exploratorios.csv,metodo_banda,object,Metodo de construccion de la banda,8,0
+pronosticos_exploratorios.csv,origenes_backtesting,float64,Cantidad de origenes de evaluacion retrospectiva,8,4
+pronosticos_exploratorios.csv,ids_bronce_entrenamiento,object,Identificadores Bronce del entrenamiento,8,0
+pronosticos_exploratorios.csv,ids_bronce_prueba,object,Identificadores Bronce de la evaluacion,8,0
+pronosticos_exploratorios.csv,origen_bronce,object,Archivo de procedencia de los datos,8,0
+pronosticos_exploratorios.csv,sha256_bronce,object,Huella SHA-256 del archivo fuente,8,0
+pronosticos_exploratorios.csv,fecha_ingesta_utc,object,Fecha de ingesta o referencia temporal disponible,8,0
+pronosticos_exploratorios.csv,metodo_fecha_ingesta,object,Metodo utilizado para obtener la fecha de ingesta,8,0
+pronosticos_exploratorios.csv,cantidad_registros_shf,int64,Cantidad de registros SHF asociados,8,0
+pronosticos_exploratorios.csv,tipo_linaje,object,Tipo de relacion de procedencia,8,0
+registros_trimestrales.parquet,municipio,object,Municipio al que corresponde la observacion,383,0
+registros_trimestrales.parquet,año,int64,Anio calendario de la observacion,383,0
+registros_trimestrales.parquet,trimestre,int64,Trimestre calendario entre 1 y 4,383,0
+registros_trimestrales.parquet,viviendas,int64,Cantidad de registros de vivienda SNIIV,383,0
+registros_trimestrales.parquet,ids_filas_bronce,object,Identificadores de filas fuente agregadas,383,0
+registros_trimestrales.parquet,origen_bronce,object,Archivo de procedencia de los datos,383,0
+registros_trimestrales.parquet,sha256_bronce,object,Huella SHA-256 del archivo fuente,383,0
+registros_trimestrales.parquet,fecha_ingesta_utc,object,Fecha de ingesta o referencia temporal disponible,383,0
+registros_trimestrales.parquet,metodo_fecha_ingesta,object,Metodo utilizado para obtener la fecha de ingesta,383,0
+registros_trimestrales.parquet,id_registro_oro,object,Identificador del registro derivado,383,0
+variables_analiticas_sniiv.parquet,año,int64,Anio calendario de la observacion,2140,0
+variables_analiticas_sniiv.parquet,mes,string,Mes registrado por la fuente,2140,0
+variables_analiticas_sniiv.parquet,estado,object,Entidad federativa,2140,0
+variables_analiticas_sniiv.parquet,municipio,object,Municipio al que corresponde la observacion,2140,0
+variables_analiticas_sniiv.parquet,segmento,object,Segmento habitacional de la fuente SNIIV,2140,0
+variables_analiticas_sniiv.parquet,viviendas,int64,Cantidad de registros de vivienda SNIIV,2140,0
+variables_analiticas_sniiv.parquet,clave_municipio,string,Clave geografica del municipio,2140,0
+variables_analiticas_sniiv.parquet,clave_estado,string,Clave geografica de la entidad,2140,0
+variables_analiticas_sniiv.parquet,origen_bronce,object,Archivo de procedencia de los datos,2140,0
+variables_analiticas_sniiv.parquet,sha256_bronce,object,Huella SHA-256 del archivo fuente,2140,0
+variables_analiticas_sniiv.parquet,fecha_ingesta_utc,object,Fecha de ingesta o referencia temporal disponible,2140,0
+variables_analiticas_sniiv.parquet,metodo_fecha_ingesta,object,Metodo utilizado para obtener la fecha de ingesta,2140,0
+variables_analiticas_sniiv.parquet,id_fila_bronce,object,Identificador de fila en la fuente Bronce,2140,0
+variables_analiticas_sniiv.parquet,mes_numero,int64,Numero de mes entre 1 y 12,2140,0
+variables_analiticas_sniiv.parquet,trimestre,int64,Trimestre calendario entre 1 y 4,2140,0
+variables_analiticas_sniiv.parquet,fecha,datetime64[ns],Fecha de referencia del periodo,2140,0
+variables_analiticas_sniiv.parquet,viviendas_zscore,float64,Cantidad de viviendas estandarizada,2140,0
+variables_analiticas_sniiv.parquet,viviendas_minmax,float64,Cantidad de viviendas escalada mediante Min-Max,2140,0
+variables_analiticas_sniiv.parquet,banda_viviendas,category,Categoria derivada de la cantidad de viviendas,2140,0
+variables_analiticas_sniiv.parquet,nivel_geografico,object,Nivel geografico de la observacion,2140,0
+variables_analiticas_sniiv.parquet,anio_trimestre,object,Identificador combinado de anio y trimestre,2140,0
+variables_analiticas_sniiv.parquet,atipico_iqr_global,bool,Indicador de valor atipico mediante IQR global,2140,0

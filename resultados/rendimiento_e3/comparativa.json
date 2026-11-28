@@ -17,48 +17,48 @@
   },
   "benchmark_despues": {
     "etapa": "despues",
-    "fecha_utc": "2026-11-28T02:46:06.935038+00:00",
+    "fecha_utc": "2026-11-28T03:23:22.667393+00:00",
     "python": "3.13.15",
     "sistema": "Windows-11-10.0.26200-SP0",
     "cpu_logicas": 12,
     "ram_total_mib": 15680.0,
-    "commit": "6b53c73cc76119991445919b12223e5a9f084913",
+    "commit": "b6ac562a5bf43647011844a718dfb0f9c9cd288a",
     "repeticiones": 10,
     "ejecuciones_exitosas": 10,
     "ejecuciones_fallidas": 0,
-    "tiempo_promedio_s": 4.2037663,
-    "tiempo_mediana_s": 4.177412,
-    "memoria_promedio_mib": 129.83399,
-    "memoria_maxima_mib": 130.1602
+    "tiempo_promedio_s": 5.5677028,
+    "tiempo_mediana_s": 5.559992,
+    "memoria_promedio_mib": 129.72853,
+    "memoria_maxima_mib": 130.1836
   },
   "comparativa": [
     {
       "indicador": "tiempo_promedio_s",
       "unidad": "segundos",
       "antes": 4.8802581,
-      "despues": 4.2037663,
-      "reduccion_porcentual": 13.8618
+      "despues": 5.5677028,
+      "reduccion_porcentual": -14.0862
     },
     {
       "indicador": "tiempo_mediana_s",
       "unidad": "segundos",
       "antes": 4.8820265,
-      "despues": 4.177412,
-      "reduccion_porcentual": 14.4328
+      "despues": 5.559992,
+      "reduccion_porcentual": -13.887
     },
     {
       "indicador": "memoria_promedio_mib",
       "unidad": "MiB",
       "antes": 130.12617,
-      "despues": 129.83399,
-      "reduccion_porcentual": 0.2245
+      "despues": 129.72853,
+      "reduccion_porcentual": 0.3056
     },
     {
       "indicador": "memoria_maxima_mib",
       "unidad": "MiB",
       "antes": 130.9844,
-      "despues": 130.1602,
-      "reduccion_porcentual": 0.6292
+      "despues": 130.1836,
+      "reduccion_porcentual": 0.6114
     },
     {
       "indicador": "ejecuciones_fallidas",

@@ -1,0 +1,92 @@
+{
+  "benchmark_antes": {
+    "etapa": "antes",
+    "fecha_utc": "2026-11-28T02:29:33.733786+00:00",
+    "python": "3.13.15",
+    "sistema": "Windows-11-10.0.26200-SP0",
+    "cpu_logicas": 12,
+    "ram_total_mib": 15680.0,
+    "commit": "6b53c73cc76119991445919b12223e5a9f084913",
+    "repeticiones": 10,
+    "ejecuciones_exitosas": 10,
+    "ejecuciones_fallidas": 0,
+    "tiempo_promedio_s": 4.8802581,
+    "tiempo_mediana_s": 4.8820265,
+    "memoria_promedio_mib": 130.12617,
+    "memoria_maxima_mib": 130.9844
+  },
+  "benchmark_despues": {
+    "etapa": "despues",
+    "fecha_utc": "2026-11-28T02:46:06.935038+00:00",
+    "python": "3.13.15",
+    "sistema": "Windows-11-10.0.26200-SP0",
+    "cpu_logicas": 12,
+    "ram_total_mib": 15680.0,
+    "commit": "6b53c73cc76119991445919b12223e5a9f084913",
+    "repeticiones": 10,
+    "ejecuciones_exitosas": 10,
+    "ejecuciones_fallidas": 0,
+    "tiempo_promedio_s": 4.2037663,
+    "tiempo_mediana_s": 4.177412,
+    "memoria_promedio_mib": 129.83399,
+    "memoria_maxima_mib": 130.1602
+  },
+  "comparativa": [
+    {
+      "indicador": "tiempo_promedio_s",
+      "unidad": "segundos",
+      "antes": 4.8802581,
+      "despues": 4.2037663,
+      "reduccion_porcentual": 13.8618
+    },
+    {
+      "indicador": "tiempo_mediana_s",
+      "unidad": "segundos",
+      "antes": 4.8820265,
+      "despues": 4.177412,
+      "reduccion_porcentual": 14.4328
+    },
+    {
+      "indicador": "memoria_promedio_mib",
+      "unidad": "MiB",
+      "antes": 130.12617,
+      "despues": 129.83399,
+      "reduccion_porcentual": 0.2245
+    },
+    {
+      "indicador": "memoria_maxima_mib",
+      "unidad": "MiB",
+      "antes": 130.9844,
+      "despues": 130.1602,
+      "reduccion_porcentual": 0.6292
+    },
+    {
+      "indicador": "ejecuciones_fallidas",
+      "unidad": "ejecuciones",
+      "antes": 0,
+      "despues": 0,
+      "reduccion_porcentual": null
+    },
+    {
+      "indicador": "excepciones_sinteticas",
+      "unidad": "casos",
+      "antes": 6,
+      "despues": 0,
+      "reduccion_porcentual": 100.0
+    },
+    {
+      "indicador": "casos_sinteticos_no_resueltos",
+      "unidad": "casos",
+      "antes": 7,
+      "despues": 0,
+      "reduccion_porcentual": 100.0
+    }
+  ],
+  "robustez": {
+    "casos_antes": 15,
+    "casos_despues": 15,
+    "rechazos_correctos_antes": 8,
+    "rechazos_correctos_despues": 15
+  },
+  "nota": "La robustez corresponde a escenarios sinteticos. Las ejecuciones con datos reales no presentaron fallos en ninguna etapa."
+}

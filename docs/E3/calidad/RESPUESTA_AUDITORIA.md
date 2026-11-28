@@ -1,0 +1,85 @@
+﻿# E3 - Respuesta a la auditoría cruzada recibida
+
+Fecha de recepción y revisión: 2026-11-28.
+
+Equipo auditor: Leslie Valadez Macías y Eimy Melissa Urbina Meza.
+
+Proyecto auditado: Observatorio inmobiliario de Colima.
+
+Versión auditada: 65c80cc0f7bd9b82706ece7ac7bcc1bad3cf7522.
+
+Fuente:
+https://github.com/Leslie581/tdl-turistico-colima/blob/main/docs/E2/auditoria-cruzada-realizada.md
+
+## Resumen
+
+- Hallazgos críticos: 0.
+- Hallazgos mayores: 1.
+- Hallazgos menores: 8.
+- Total: 9.
+
+La auditoría fue realizada sobre una versión anterior a E3.
+Los hallazgos se conservan con sus identificadores originales.
+
+## Matriz de respuesta y seguimiento
+
+| ID | Severidad | Acción requerida | Evidencia inicial | Estado |
+|---|---|---|---|---|
+| IN-01 | Mayor | Medir tasa de éxito, MTBF, MTTR y disponibilidad de captura | Historial GitHub Actions | Pendiente de medición actualizada |
+| IN-02 | Menor | Medir meses observados y documentar ausencias SNIIV | Productos SNIIV | Pendiente |
+| IN-03 | Menor | Identificar capturas con contenido repetido mediante hash canónico | Capturas Bronce | Pendiente |
+| IN-04 | Menor | Añadir reintentos y validar antes de publicar | extractores y captura.yml | Pendiente |
+| IN-05 | Menor | Ampliar pruebas y corregir reproducibilidad | 24 pruebas pasan; cobertura E3 de 28% | En proceso |
+| IN-06 | Menor | Conciliar cifras, estados y enlaces históricos | Documentación E0-E3 | Pendiente |
+| IN-07 | Menor | Completar y verificar diccionario de datos Oro | Diccionario publicado E3 de 41 campos | Parcialmente atendido; falta comprobar alcance completo |
+| IN-08 | Menor | Completar PSP con fases, tiempos y defectos trazables | docs/psp.md y registros PSP | Pendiente |
+| IN-09 | Menor | Integrar revisión de secretos, respaldos y configuración segura | CI y documentación de seguridad | Pendiente |
+
+## Criterios para cerrar un hallazgo
+
+Un hallazgo solo pasará a CERRADO cuando:
+
+1. Exista una corrección o una justificación técnica verificable.
+2. Se identifique la evidencia concreta.
+3. Se ejecute una comprobación adecuada.
+4. Se registre el resultado real.
+5. Se indiquen las limitaciones restantes.
+
+## Observaciones
+
+El resultado de cobertura actual es 28% para el paquete
+pipeline, con 24 pruebas automatizadas aprobadas.
+
+La ausencia de hallazgos críticos en la auditoría E2
+no demuestra por sí sola la ausencia de nuevos riesgos E3.
+
+Este documento no constituye una certificación ISO.
+
+## Seguimiento de acciones correctivas E3
+
+Corte: 28 de noviembre de 2026.
+
+| ID | Accion realizada | Evidencia | Estado |
+|---|---|---|---|
+| IN-01 | Medicion actualizada de ejecuciones programadas | DIAGNOSTICO_CAPTURA.md | Abierto: tasa de exito 92.86% en ventana evaluada |
+| IN-02 | Identificacion de meses observados y cobertura parcial | resultados/calidad_e3/cobertura_trimestral_sniiv.csv | Atendido localmente; persisten ausencias de la fuente |
+| IN-03 | Hash canonico, deduplicacion consecutiva y regresion A-B-A | extractores/registro_sniiv.py y tests/test_extractor_e3.py | Corregido localmente; pendiente CI |
+| IN-04 | Reintentos HTTP, validacion previa y concurrencia | extractores/ y captura.yml | Parcialmente atendido |
+| IN-05 | Ampliacion de pruebas, cobertura superior al 60% y reproduccion exacta | COBERTURA.md y pipeline/reproducir_e3.py | Pendiente verificacion remota |
+| IN-06 | Actualizacion documental de E2 y conciliacion de resultados | docs/E2/ENTREGA.md y docs/relatoria-E2.md | Parcialmente atendido |
+| IN-07 | Diccionario ampliado de siete productos y 113 campos | resultados/calidad_e3/diccionario_oro_ampliado.csv | Atendido localmente |
+| IN-08 | Reconstruccion retrospectiva de tiempos y defectos PSP | RETROSPECTIVA_PSP.md y calidad/psp-*.csv | Parcialmente atendido |
+| IN-09 | Escaneo Gitleaks, workflow de seguridad y restauracion de protecciones Streamlit | SEGURIDAD_E3.md | Pendiente CI y recuperacion independiente |
+
+## Balance
+
+- Hallazgos criticos de la auditoria recibida: 0.
+- Hallazgos mayores: 1.
+- Hallazgos menores: 8.
+- Hallazgos con acciones de seguimiento: 9 de 9.
+
+No se declara el cierre definitivo de los
+hallazgos cuya comprobacion remota sigue pendiente.
+
+La tasa de ejecuciones exitosas no equivale
+directamente a disponibilidad medida en tiempo.

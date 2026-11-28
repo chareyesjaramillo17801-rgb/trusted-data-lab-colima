@@ -37,3 +37,33 @@ El origen, hash y granularidad importan tanto como la presencia de datos; una me
 **Evidencias:** [ficha E2](E2/ENTREGA.md), [linaje](E2/LINAJE.md), [Estadística](E2/estadistica/INFORME_ESTADISTICA_E2.md), [Calidad](E2/calidad/INFORME_CALIDAD_E2.md), [resultados estadísticos](../resultados/estadistica_e2/), [métricas de Calidad](../resultados/calidad_e2/), [auditoría pendiente](E2/calidad/PLANTILLA_AUDITORIA_CRUZADA.md).
 
 **Uso de IA:** se utilizó ChatGPT para apoyo en planificación, código, revisión y redacción. Las ejecuciones locales, resultados y decisiones se contrastaron con salidas de PowerShell y archivos del proyecto; no se fabricaron auditorías externas ni tiempos de trabajo.
+
+## Actualizacion documental posterior al cierre E2
+
+Fecha: 2026-11-28.
+
+El tag e2 fue actualizado al commit:
+
+65c80cc0f7bd9b82706ece7ac7bcc1bad3cf7522
+
+La version final incluye las evidencias de
+Ingenieria de Datos, Estadistica, Calidad
+y auditoria cruzada realizada.
+
+Se conserva el tag respaldo-e2-inicial
+como referencia de la version anterior.
+
+Auditoria realizada:
+docs/E2/calidad/AUDITORIA_CRUZADA_E2_TDL_TURISTICO.md
+
+Auditoria recibida:
+0 hallazgos criticos, 1 mayor y 8 menores.
+
+El seguimiento de los hallazgos recibidos
+se documenta en:
+
+docs/E3/calidad/RESPUESTA_AUDITORIA.md
+
+Esta actualizacion sustituye las referencias
+anteriores al estado pendiente de la auditoria
+y del cierre del tag e2.

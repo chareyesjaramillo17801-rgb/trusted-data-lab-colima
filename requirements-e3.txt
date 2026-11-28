@@ -1,2 +1,4 @@
 ﻿-r requirements-e1.txt
 psutil>=7.2,<8
+matplotlib==3.10.0
+pytest-cov==7.1.0

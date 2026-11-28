@@ -144,6 +144,11 @@ def validar_sniiv(df):
     validos, rechazados = _partir(df, razones)
 
     if not validos.empty:
+        for columna in ["año", "viviendas"]:
+            validos[columna] = pd.to_numeric(
+                validos[columna], errors="raise"
+            ).astype("int64")
+
         ESQUEMA_SNIIV.validate(validos, lazy=True)
 
     return validos, rechazados
@@ -217,6 +222,15 @@ def validar_shf(df):
     validos, rechazados = _partir(df, razones)
 
     if not validos.empty:
+        for columna in ["Año", "Trimestre"]:
+            validos[columna] = pd.to_numeric(
+                validos[columna], errors="raise"
+            ).astype("int64")
+
+        validos["Indice"] = pd.to_numeric(
+            validos["Indice"], errors="raise"
+        ).astype("float64")
+
         ESQUEMA_SHF.validate(validos, lazy=True)
 
     return validos, rechazados

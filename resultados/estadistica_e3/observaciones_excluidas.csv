@@ -1,0 +1,9 @@
+﻿municipio,anio,trimestre,viviendas,indice_shf,proporcion_media,concentracion_hhi,viviendas_anterior,indice_anterior,variacion_anual_indice,variacion_anual_viviendas,periodo,motivo
+Manzanillo,2010,1,72,70.69,0.06944444444444445,0.8452932098765431,,,,,2010-T1,variacion_anual_indice; variacion_anual_viviendas
+Manzanillo,2010,2,772,72.01,0.17487046632124353,0.26040296383795536,,,,,2010-T2,variacion_anual_indice; variacion_anual_viviendas
+Manzanillo,2010,3,400,73.21,0.0775,0.432525,,,,,2010-T3,variacion_anual_indice; variacion_anual_viviendas
+Manzanillo,2010,4,387,74.15,0.12919896640826872,0.3335603496050584,,,,,2010-T4,variacion_anual_indice; variacion_anual_viviendas
+Villa de Álvarez,2010,1,681,71.49,0.06461086637298091,0.2655182302953461,,,,,2010-T1,variacion_anual_indice; variacion_anual_viviendas
+Villa de Álvarez,2010,2,321,72.62,0.102803738317757,0.31264254034801675,,,,,2010-T2,variacion_anual_indice; variacion_anual_viviendas
+Villa de Álvarez,2010,3,316,73.67,0.04113924050632911,0.2781204935106554,,,,,2010-T3,variacion_anual_indice; variacion_anual_viviendas
+Villa de Álvarez,2010,4,478,74.76,0.04811715481171548,0.3125470492463367,,,,,2010-T4,variacion_anual_indice; variacion_anual_viviendas

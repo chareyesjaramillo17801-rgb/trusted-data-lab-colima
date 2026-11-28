@@ -1,0 +1,13 @@
+{
+  "capturas": 26,
+  "contenidos_unicos": 1,
+  "capturas_redundantes": 25,
+  "redundancia_pct": 96.1538,
+  "bytes_redundantes": 11863075,
+  "inicio_observado": "2010-01",
+  "fin_observado": "2026-08",
+  "meses_esperados_por_municipio": 200,
+  "municipios_evaluados": 10,
+  "periodos_municipales_ausentes": 1151,
+  "nota": "La ausencia de registros no implica necesariamente cero viviendas."
+}

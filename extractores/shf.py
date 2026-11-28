@@ -1,19 +1,27 @@
 """Descarga un recurso estructurado de SHF cuando se configure su URL oficial."""
-from datetime import datetime, timezone
+import json
+import os
+from datetime import UTC, datetime
 from pathlib import Path
-import os, json, requests
+
+from extractores.registro_sniiv import crear_sesion
 
 OUT = Path("data/bronce/shf")
-UA = "TDL-Observatorio-Colima/1.0 (proyecto academico; contacto: completar-correo)"
+UA = "TDL-Observatorio-Colima/1.1 (proyecto academico)"
 
 def main():
     url = os.getenv("SHF_DATOS_URL")
     if not url:
         raise SystemExit("Falta SHF_DATOS_URL. Copia la URL del archivo 'datos abiertos' de SHF.")
     OUT.mkdir(parents=True, exist_ok=True)
-    r = requests.get(url, headers={"User-Agent": UA}, timeout=120)
+    with crear_sesion() as sesion:
+        r = sesion.get(url, headers={"User-Agent": UA}, timeout=(15, 120))
     r.raise_for_status()
-    stamp = datetime.now(timezone.utc).strftime("%Y%m%dT%H%M%SZ")
+    if not r.content:
+        raise ValueError("Respuesta vacia")
+    if "text/html" in r.headers.get("Content-Type", "").lower():
+        raise ValueError("Se recibio HTML en lugar de datos")
+    stamp = datetime.now(UTC).strftime("%Y%m%dT%H%M%SZ")
     suffix = ".xlsx" if "spreadsheet" in r.headers.get("Content-Type","") else ".bin"
     path = OUT / f"indice_shf_{stamp}{suffix}"
     path.write_bytes(r.content)

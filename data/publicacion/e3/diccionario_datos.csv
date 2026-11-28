@@ -1,0 +1,42 @@
+﻿dataset,campo,tipo,nulos,valores_unicos,permite_nulo_estructural,descripcion,unidad,rol
+registros_trimestrales,municipio,object,0,8,False,Nombre oficial del municipio de Colima.,Texto,Dimension geografica
+registros_trimestrales,año,int64,0,17,False,Anio calendario de referencia del registro.,Anio,Dimension temporal
+registros_trimestrales,trimestre,int64,0,4,False,"Trimestre calendario del registro, entre 1 y 4.",Trimestre,Dimension temporal
+registros_trimestrales,viviendas,int64,0,221,False,Cantidad de viviendas registradas en SNIIV durante el periodo y municipio correspondiente.,Viviendas,Indicador
+registros_trimestrales,ids_filas_bronce,object,0,383,False,Lista JSON de identificadores de registros originales que contribuyen al agregado.,Lista JSON,Trazabilidad
+registros_trimestrales,origen_bronce,object,0,1,False,Ruta relativa del archivo original en Bronce.,Ruta,Trazabilidad
+registros_trimestrales,sha256_bronce,object,0,1,False,Huella SHA256 del archivo original.,Hexadecimal,Integridad
+registros_trimestrales,fecha_ingesta_utc,object,0,1,False,Fecha asociada a la ingesta del archivo original.,Fecha ISO 8601 UTC,Trazabilidad
+registros_trimestrales,metodo_fecha_ingesta,object,0,1,False,Metodo utilizado para determinar la fecha de ingesta. Puede corresponder a metadatos o fecha de modificacion.,Texto,Trazabilidad
+registros_trimestrales,id_registro_oro,object,0,383,False,Identificador tecnico del registro en la capa Oro.,Identificador,Clave tecnica
+indice_shf_colima,Consecutivo,int64,0,258,False,Identificador consecutivo del archivo original SHF.,Identificador,Clave de origen
+indice_shf_colima,Global,object,258,0,True,Categoria geografica global del archivo SHF. No aplica al alcance estatal y municipal seleccionado.,Texto,Dimension geografica
+indice_shf_colima,Estado,object,0,1,False,Entidad federativa correspondiente al indice SHF.,Texto,Dimension geografica
+indice_shf_colima,Municipio,object,86,2,True,Municipio correspondiente al indice SHF. Nulo cuando el registro es estatal.,Texto,Dimension geografica
+indice_shf_colima,Trimestre,int64,0,4,False,Trimestre calendario del indice SHF.,Trimestre,Dimension temporal
+indice_shf_colima,Año,int64,0,22,False,Anio calendario de referencia del indice SHF.,Anio,Dimension temporal
+indice_shf_colima,Indice,float64,0,248,False,Indice SHF de precios de la vivienda. No representa un precio monetario ni una renta.,Puntos de indice,Indicador
+indice_shf_colima,origen_bronce,object,0,1,False,Ruta relativa del archivo original en Bronce.,Ruta,Trazabilidad
+indice_shf_colima,sha256_bronce,object,0,1,False,Huella SHA256 del archivo original.,Hexadecimal,Integridad
+indice_shf_colima,fecha_ingesta_utc,object,0,1,False,Fecha asociada a la ingesta del archivo original.,Fecha ISO 8601 UTC,Trazabilidad
+indice_shf_colima,metodo_fecha_ingesta,object,0,1,False,Metodo utilizado para determinar la fecha de ingesta. Puede corresponder a metadatos o fecha de modificacion.,Texto,Trazabilidad
+indice_shf_colima,id_fila_bronce,object,0,258,False,Identificador de la fila original del archivo fuente.,Identificador,Trazabilidad
+indice_shf_colima,nivel_geografico,object,0,2,False,Nivel territorial del registro: estatal o municipal.,Categoria,Dimension geografica
+indice_shf_colima,fecha,datetime64[ns],0,86,False,Fecha correspondiente al primer dia del trimestre.,Fecha,Dimension temporal
+indice_shf_colima,id_registro_oro,object,0,258,False,Identificador tecnico del registro en la capa Oro.,Identificador,Clave tecnica
+comparacion_municipal,municipio,object,0,2,False,Nombre oficial del municipio de Colima.,Texto,Dimension geografica
+comparacion_municipal,año,int64,0,17,False,Anio calendario de referencia del registro.,Anio,Dimension temporal
+comparacion_municipal,trimestre,int64,0,4,False,"Trimestre calendario del registro, entre 1 y 4.",Trimestre,Dimension temporal
+comparacion_municipal,viviendas,int64,0,121,False,Cantidad de viviendas registradas en SNIIV durante el periodo y municipio correspondiente.,Viviendas,Indicador
+comparacion_municipal,ids_filas_bronce,object,0,131,False,Lista JSON de identificadores de registros originales que contribuyen al agregado.,Lista JSON,Trazabilidad
+comparacion_municipal,origen_bronce_sniiv,object,0,1,False,Ruta relativa del archivo original en Bronce. Fuente: SNIIV.,Ruta,Trazabilidad
+comparacion_municipal,sha256_bronce_sniiv,object,0,1,False,Huella SHA256 del archivo original. Fuente: SNIIV.,Hexadecimal,Integridad
+comparacion_municipal,fecha_ingesta_utc_sniiv,object,0,1,False,Fecha asociada a la ingesta del archivo original. Fuente: SNIIV.,Fecha ISO 8601 UTC,Trazabilidad
+comparacion_municipal,metodo_fecha_ingesta_sniiv,object,0,1,False,Metodo utilizado para determinar la fecha de ingesta. Puede corresponder a metadatos o fecha de modificacion. Fuente: SNIIV.,Texto,Trazabilidad
+comparacion_municipal,id_registro_oro,object,0,131,False,Identificador tecnico del registro en la capa Oro.,Identificador,Clave tecnica
+comparacion_municipal,indice_shf,float64,0,130,False,Indice SHF asociado al municipio y trimestre de la comparacion con SNIIV.,Puntos de indice,Indicador
+comparacion_municipal,id_fila_bronce,object,0,131,False,Identificador de la fila original del archivo fuente.,Identificador,Trazabilidad
+comparacion_municipal,origen_bronce_shf,object,0,1,False,Ruta relativa del archivo original en Bronce. Fuente: SHF.,Ruta,Trazabilidad
+comparacion_municipal,sha256_bronce_shf,object,0,1,False,Huella SHA256 del archivo original. Fuente: SHF.,Hexadecimal,Integridad
+comparacion_municipal,fecha_ingesta_utc_shf,object,0,1,False,Fecha asociada a la ingesta del archivo original. Fuente: SHF.,Fecha ISO 8601 UTC,Trazabilidad
+comparacion_municipal,metodo_fecha_ingesta_shf,object,0,1,False,Metodo utilizado para determinar la fecha de ingesta. Puede corresponder a metadatos o fecha de modificacion. Fuente: SHF.,Texto,Trazabilidad

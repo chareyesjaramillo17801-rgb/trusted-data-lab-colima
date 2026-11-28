@@ -1,0 +1,7 @@
+﻿id,entrega,fecha_deteccion,fase_introduccion,fase_deteccion,defecto,severidad,estado,minutos_correccion,evidencia
+D-01,E0,2026-11-09,Configuracion,Integracion,Reglas gitignore impedian incorporar Bronce,No clasificada,Corregido,,docs/psp.md
+D-02,E0,2026-11-09,Desarrollo,Validacion,Seleccion incorrecta de archivos JSON,No clasificada,Corregido,,docs/psp.md
+DEF-E1-001,E1,2026-11-13,Configuracion,Auditoria de dependencias,Restriccion de version de pytest incompatible con la correccion requerida,No clasificada,Corregido,,docs/relatoria-E1.md
+DEF-E1-002,E1,2026-11-13,Desarrollo,Analisis estatico,Observaciones de Ruff,Menor,Corregido,,docs/relatoria-E1.md
+DEF-E3-001,E3,2026-11-27,Optimizacion,Pruebas de robustez,Alteracion de tipos numericos en lotes mixtos,Mayor propuesta,Corregido y verificado,,docs/E3/DEF-E3-001.md
+DEF-E3-002,E3,2026-11-28,Desarrollo previo,Analisis estatico,Incumplimientos de estilo en extractores historicos,Menor,Corregido y verificado,,docs/E3/calidad/COBERTURA.md

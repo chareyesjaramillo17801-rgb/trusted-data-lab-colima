@@ -1,10 +1,10 @@
 # Entrega E2 — TRUSTED DATA LAB | Observatorio inmobiliario de Colima
 
-**Modalidad:** individual. **Corte documental:** 22 de noviembre de 2026. **Estado:** implementaciones y evaluaciones internas publicadas en `main`; auditoría cruzada externa pendiente.
+**Modalidad:** individual. **Actualizacion documental:** 28 de noviembre de 2026. **Estado:** E2 publicada; auditorias cruzadas realizadas.
 
 **Repositorio:** https://github.com/chareyesjaramillo17801-rgb/trusted-data-lab-colima  
 **Último commit de Calidad confirmado:** [`5b83f12`](https://github.com/chareyesjaramillo17801-rgb/trusted-data-lab-colima/commit/5b83f12).  
-**Tag `e2`:** https://github.com/chareyesjaramillo17801-rgb/trusted-data-lab-colima/tree/e2 — **advertencia:** apunta a la versión anterior a la integración de Estadística y Calidad; para revisar todas las evidencias recientes usar `main` hasta definir el cierre de versión.
+**Tag `e2`:** https://github.com/chareyesjaramillo17801-rgb/trusted-data-lab-colima/tree/e2 - Version final: `65c80cc0f7bd9b82706ece7ac7bcc1bad3cf7522`.
 
 ## 1. Ingeniería de Datos — fuente especializada y cruce espacial
 
@@ -38,6 +38,6 @@
 
 - **Relatoría E2:** [`docs/relatoria-E2.md`](../relatoria-E2.md), con cronología, decisiones, incidencias, límites y declaración de uso de IA.
 - **Bitácoras:** [`calidad/defectos-individual.csv`](../../calidad/defectos-individual.csv) y [`calidad/tiempo-individual.csv`](../../calidad/tiempo-individual.csv). El tiempo E2 no se presenta como cronometraje exacto cuando no existe registro.
-- **Pendientes reales:** auditoría cruzada bidireccional; comprobación de los hallazgos de nulos/linaje; verificación de CI tras el commit documental; acordar versión final del tag `e2` para que incluya las tres materias; confirmar canal oficial de entrega cuando sea comunicado.
+- **Seguimiento E3:** acciones correctivas de auditoria, verificacion remota de CI y evaluacion docente.
 
-**Nota:** la existencia de archivos y las pruebas aprobadas no acreditan por sí solas todos los criterios de la rúbrica; la evaluación docente y la auditoría externa siguen pendientes.
+**Nota:** la evaluacion docente sigue pendiente. Las acciones correctivas se documentan en [Respuesta de auditoria](../E3/calidad/RESPUESTA_AUDITORIA.md).

@@ -1,0 +1,3 @@
+etapa,ejecuciones,tiempo_promedio_s,tiempo_mediana_s,memoria_promedio_mib,memoria_maxima_mib,ejecuciones_fallidas
+antes,10,6.045817019999868,5.970555649999824,129.78359375,130.2421875,0
+despues,10,3.706918410000071,3.694877550000001,125.179296875,125.640625,0
