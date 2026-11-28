@@ -62,7 +62,7 @@ def principal():
  sniiv['mes']=sniiv['mes'].astype('string').str.lower()
  sniiv['clave_estado']=sniiv['clave_estado'].astype('string').str.zfill(2)
  sniiv['clave_municipio']=sniiv['clave_municipio'].astype('string').str.zfill(3)
- sv,sr=validar_sniiv(sniiv) 
+ sv,sr=validar_sniiv(sniiv)
  shf=pd.read_excel(origen_shf)
 
  # E3: filtrado temprano, conservando el linaje original.
