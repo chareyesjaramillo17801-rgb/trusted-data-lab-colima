@@ -1,4 +1,4 @@
-﻿# Autoevaluacion CMMI - E3
+# Autoevaluacion CMMI - E3
 
 ## 1. Objetivo
 
@@ -29,7 +29,7 @@ orientativa. No equivale a un appraisal oficial.
 | Gestion de configuracion | Git, ramas y tags | Implementada |
 | Aseguramiento de calidad | Ruff, pruebas y auditoria | Implementada parcialmente |
 | Medicion y analisis | Cobertura, tiempos y memoria | Implementada parcialmente |
-| Verificacion y validacion | 52 pruebas automatizadas | Implementada parcialmente |
+| Verificacion y validacion | 55 pruebas automatizadas en la validacion previa | Implementada parcialmente |
 | Gestion de riesgos | Limitaciones y hallazgos documentados | Parcial |
 | Gestion de proveedores | Fuentes publicas identificadas | Parcial |
 
@@ -39,13 +39,19 @@ no una lista normativa exhaustiva de CMMI.
 
 ## 4. Indicadores cuantitativos
 
-- Pruebas aprobadas: 52.
-- Cobertura ampliada: 68.58%.
+- Pruebas aprobadas en la validacion integral previa: 55.
+- Cobertura previa de pipeline y extractores: 68.07%.
 - Reduccion del tiempo del pipeline: 38.69%.
 - Reduccion media de memoria: 3.55%.
 - Exito de captura programada en la ventana
   evaluada: 92.86%.
 - Hallazgos criticos en auditoria recibida: 0.
+- Completitud bruta global de Oro: 99.3781%.
+- Completitud aplicable de ocho productos Oro: 100%.
+- Cobertura diaria de captura: 85.71%.
+- Registros reproducidos desde clon limpio propio: 772.
+- Defectos documentados retrospectivamente: 10.
+- Disponibilidad temporal del 95%: no acreditada.
 
 La existencia de indicadores cuantitativos
 no implica alcanzar el nivel 4 de madurez.
@@ -64,7 +70,7 @@ disponibilidad y gestion de riesgos.
 - Formalizar estimaciones antes del desarrollo.
 - Registrar tiempos y defectos por fase.
 - Mantener indicadores con periodicidad definida.
-- Automatizar controles de calidad y seguridad.
+- Mantener y verificar los controles automatizados de calidad y seguridad.
 - Verificar reproducibilidad independiente.
 - Documentar y verificar acciones correctivas.
 

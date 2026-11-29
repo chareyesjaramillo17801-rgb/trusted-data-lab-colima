@@ -1,4 +1,4 @@
-﻿# Autoevaluacion MoProSoft - E3
+# Autoevaluacion MoProSoft - E3
 
 ## 1. Marco de referencia
 
@@ -23,7 +23,7 @@ No constituye una evaluacion oficial de conformidad.
 | Bienes, servicios e infraestructura | GitHub Actions y Streamlit | Parcial | Continuidad y disponibilidad |
 | Conocimiento de la organizacion | Documentacion, diccionarios y linaje | Parcial | Formalizar gestion del conocimiento |
 | Administracion de proyectos especificos | Entregas, commits y auditoria | Parcial | Seguimiento sistematico de riesgos |
-| Desarrollo y mantenimiento de software | Pipeline, dashboard y 52 pruebas | Implementado con evidencias | Verificacion remota y mantenimiento continuo |
+| Desarrollo y mantenimiento de software | Pipeline, dashboard y 55 pruebas en la validacion previa | Implementado con evidencias | Mantenimiento continuo y verificacion de la version definitiva |
 
 ## 3. Capacidad estimada
 
@@ -43,7 +43,7 @@ de proceso exigidos por el modelo.
 
 - Formalizar el seguimiento de riesgos.
 - Mantener registros PSP contemporaneos.
-- Automatizar controles de calidad.
+- Mantener los controles automatizados de calidad y seguridad.
 - Verificar disponibilidad de captura.
 - Documentar recursos y responsabilidades.
 - Cerrar hallazgos con evidencia verificable.

@@ -1,0 +1,132 @@
+{
+  "ejecutado_utc": "2026-11-29T01:55:54.096737+00:00",
+  "commit_base": "6b53c73cc76119991445919b12223e5a9f084913",
+  "sha256_extractor_anterior": "2dd1320906e2bf797d95d7b1c5608646926bcf27005c364586dbc59dceeedecf",
+  "sha256_extractor_actual": "9d9404e495e72cadd5df5658d09ef1602083a9f235af23c9eddff3bd95933d21",
+  "sha256_fuente": "d147db5df6ae7ac835532b84d45041a315a21e50e897ba78e434b8b7cd5a4273",
+  "registros_por_respuesta": 2140,
+  "entorno": "HTTP local controlado; sin solicitudes a SNIIV",
+  "resumen": [
+    {
+      "version": "antes",
+      "consultas": 20,
+      "exitos": 20,
+      "errores": 0,
+      "tiempo_medio_s": 0.03934133500006283,
+      "mediana_s": 0.03960804999951506,
+      "archivos_datos": 20,
+      "archivos_metadata": 20,
+      "bytes_datos": 9490460,
+      "bytes_metadata": 5740,
+      "bytes_totales": 9496200
+    },
+    {
+      "version": "despues",
+      "consultas": 20,
+      "exitos": 20,
+      "errores": 0,
+      "tiempo_medio_s": 0.0951394950006943,
+      "mediana_s": 0.09745945000395295,
+      "archivos_datos": 1,
+      "archivos_metadata": 20,
+      "bytes_datos": 474523,
+      "bytes_metadata": 10324,
+      "bytes_totales": 484847
+    }
+  ],
+  "reduccion_archivos_datos_pct": 95.0,
+  "reduccion_bytes_datos_pct": 95.0,
+  "reduccion_bytes_totales_pct": 94.89430509045724,
+  "reduccion_tiempo_pct": -141.83087584735583,
+  "calidad": [
+    {
+      "caso": "respuesta_vacia",
+      "version": "antes",
+      "error": "",
+      "archivos_invalidos_guardados": 1,
+      "rechazo_correcto": false
+    },
+    {
+      "caso": "respuesta_vacia",
+      "version": "despues",
+      "error": "ValueError",
+      "archivos_invalidos_guardados": 0,
+      "rechazo_correcto": true
+    },
+    {
+      "caso": "campo_ausente",
+      "version": "antes",
+      "error": "",
+      "archivos_invalidos_guardados": 1,
+      "rechazo_correcto": false
+    },
+    {
+      "caso": "campo_ausente",
+      "version": "despues",
+      "error": "ValueError",
+      "archivos_invalidos_guardados": 0,
+      "rechazo_correcto": true
+    },
+    {
+      "caso": "viviendas_negativas",
+      "version": "antes",
+      "error": "",
+      "archivos_invalidos_guardados": 1,
+      "rechazo_correcto": false
+    },
+    {
+      "caso": "viviendas_negativas",
+      "version": "despues",
+      "error": "ValueError",
+      "archivos_invalidos_guardados": 0,
+      "rechazo_correcto": true
+    },
+    {
+      "caso": "clave_duplicada",
+      "version": "antes",
+      "error": "",
+      "archivos_invalidos_guardados": 1,
+      "rechazo_correcto": false
+    },
+    {
+      "caso": "clave_duplicada",
+      "version": "despues",
+      "error": "ValueError",
+      "archivos_invalidos_guardados": 0,
+      "rechazo_correcto": true
+    },
+    {
+      "caso": "estado_incorrecto",
+      "version": "antes",
+      "error": "",
+      "archivos_invalidos_guardados": 1,
+      "rechazo_correcto": false
+    },
+    {
+      "caso": "estado_incorrecto",
+      "version": "despues",
+      "error": "ValueError",
+      "archivos_invalidos_guardados": 0,
+      "rechazo_correcto": true
+    }
+  ],
+  "confiabilidad": [
+    {
+      "version": "antes",
+      "intentos_http": 1,
+      "recuperado": false,
+      "error": "HTTPError",
+      "segundos": 0.02579859999968903,
+      "archivos_datos": 0
+    },
+    {
+      "version": "despues",
+      "intentos_http": 3,
+      "recuperado": true,
+      "error": "",
+      "segundos": 4.09113019999495,
+      "archivos_datos": 1
+    }
+  ],
+  "fuente_original_intacta": true
+}

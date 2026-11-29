@@ -6,9 +6,11 @@
 - **Sector:** mercado habitacional e inmobiliario.
 - **Region:** Colima, Mexico.
 - **Modalidad:** individual.
+- **Integrante:** Christian Aylen Reyes Jaramillo.
+- **Tag previsto:** e3 (pendiente de creacion).
 - **Version:** 1.0.0-e3.
 - **Fecha de preparacion:** 28 de noviembre de 2026.
-- **Estado:** publicado y validado; pendiente de etiquetado e3.
+- **Estado:** version previa publicada y validada; candidata complementaria validada localmente en Windows y Linux; publicacion pendiente.
 
 **Repositorio:**
 https://github.com/chareyesjaramillo17801-rgb/trusted-data-lab-colima
@@ -20,7 +22,30 @@ La version E3 del dashboard fue probada localmente
 y en Streamlit. Las ocho pruebas funcionales
 del servicio publicado fueron aprobadas.
 
+## Resumen ejecutivo
+
+- Ingenieria: reduccion del tiempo del pipeline del 38.69%, optimizacion del extractor y preparacion de 772 registros para publicacion abierta.
+- Estadistica: PCA de seis variables sobre 123 observaciones, MANOVA exploratorio y visualizacion factorial interactiva.
+- Calidad: completitud aplicable de Oro del 100%, seguimiento de nueve hallazgos y cobertura de pruebas de la candidata del 68.09%.
+
 ## 1. Ingenieria de Datos
+
+### Matriz de cumplimiento
+
+| Criterio | Evidencia | Nota del equipo |
+|---|---|---|
+| Optimizacion cuantitativa | [Benchmark](../../resultados/rendimiento_e3/resumen_alternado.json) | Tiempo -38.69%; memoria -3.55% |
+| Conservacion de resultados | [Optimizacion](optimizacion.md) | Siete productos equivalentes |
+| Mejoras derivadas de auditoria | [Benchmark extractor](../../resultados/calidad_e3/benchmark_extractor_e3.json) | Archivos redundantes -95%; cinco entradas invalidas rechazadas |
+| Dataset curado | [Paquete de datos](../../data/publicacion/e3/) | 772 registros en tres tablas |
+| Licencia abierta | [Licencia](../../data/publicacion/e3/LICENSE.md) | CC BY 4.0 para aportaciones propias |
+| Datasheet | [Ficha de datos](datasheet.md) | Composicion, fuentes, usos y limitaciones |
+| Reproducibilidad | [Reproduccion](../../pipeline/reproducir_e3.py) | Clon propio aprobado; tercero pendiente |
+
+El extractor optimizado mejora almacenamiento y robustez,
+pero aumenta la latencia de las capturas controladas.
+No se declara una mejora temporal del extractor.
+
 
 ### Optimizacion del pipeline
 
@@ -61,6 +86,20 @@ respetando las condiciones de las fuentes originales.
 - [Integridad](../../data/publicacion/e3/SHA256SUMS.txt)
 
 ## 2. Estadistica
+
+### Matriz de cumplimiento
+
+| Criterio | Evidencia | Nota del equipo |
+|---|---|---|
+| Matriz multivariada | [Resultados](../../resultados/estadistica_e3/) | 123 observaciones y seis variables |
+| Covarianza y correlacion | [Informe](estadistica/ANALISIS_MULTIVARIADO.md) | Calculadas e interpretadas |
+| Normalidad multivariada | [Diagnostico](../../pipeline/diagnostico_estadistico_e3.py) | Mardia y QQ Mahalanobis |
+| PCA estandarizado | [PCA](../../pipeline/pca_e3.py) | Seis componentes interpretados |
+| Varianza explicada y cargas | [Informe](estadistica/ANALISIS_MULTIVARIADO.md) | PC1 y PC2: 69.98% |
+| Scree plot y biplot | [Resultados](../../resultados/estadistica_e3/) | Graficas generadas |
+| MANOVA | [MANOVA](../../pipeline/manova_e3.py) | Wilks y Pillai; alcance exploratorio |
+| Mapa factorial | [Dashboard](https://trusted-data-lab-colima-8dbknfsg2lhzub8uvrrhqo.streamlit.app) | Visualizacion interactiva |
+
 
 ### Analisis multivariado
 
@@ -108,13 +147,30 @@ No constituyen evidencia causal.
 
 ## 3. Calidad de Software
 
-### Resultados locales
+### Matriz de cumplimiento
+
+| Criterio | Evidencia | Nota del equipo |
+|---|---|---|
+| Auditoria cruzada | [Respuesta](calidad/RESPUESTA_AUDITORIA.md) | Nueve hallazgos con seguimiento; cero criticos |
+| MoProSoft | [Autoevaluacion](calidad/AUTOEVALUACION_MOPROSOFT.md) | Nivel 1 orientativo; nivel 2 como objetivo |
+| CMMI | [Autoevaluacion](calidad/AUTOEVALUACION_CMMI.md) | Nivel 1 orientativo; nivel 2 como objetivo |
+| Comparacion de modelos | [Comparativa](calidad/COMPARATIVA_MODELOS.md) | Modelos solicitados incluidos |
+| Retrospectiva PSP | [Retrospectiva](calidad/RETROSPECTIVA_PSP.md) | Diez defectos; tiempos retrospectivos |
+| Tendencias | [Informe](calidad/TENDENCIAS_CALIDAD.md) | DataOps, observabilidad, DevSecOps y gobernanza IA |
+| Completitud de Oro | [Completitud](calidad/COMPLETITUD_ORO.md) | 99.3781% bruta y 100% aplicable |
+| Disponibilidad | [Disponibilidad](calidad/DISPONIBILIDAD_E3.md) | Umbral del 95% no acreditado |
+| Cobertura | [Pruebas](calidad/COBERTURA.md) | 68.09% en candidata Linux |
+| Seguridad | [Seguridad](calidad/SEGURIDAD_E3.md) | Cero detecciones en candidata local |
+| Sello TDL | [Solicitud](calidad/SOLICITUD_SELLO_TDL.md) | Solicitado para evaluacion; no otorgado |
+
+
+### Resultados de la validacion integral de la candidata
 
 | Indicador | Resultado |
 |---|---:|
 | Pruebas aprobadas | 55 |
 | Pruebas fallidas | 0 |
-| Cobertura integral | 68.07% |
+| Cobertura integral | 68.09% |
 | Umbral requerido | 60% |
 | Errores Ruff | 0 |
 | Vulnerabilidades conocidas segun pip-audit | 0 |
@@ -157,7 +213,7 @@ Para iniciar el dashboard:
 
 - Reproduccion local exacta: 772 registros.
 - Integridad del paquete: 10 archivos verificados.
-- Publicacion y correccion final realizadas.
+- Version previa publicada y corregida; actualizaciones complementarias pendientes de publicacion.
 - GitHub Actions: calidad #19 y seguridad #2 aprobados.
 - Clon limpio desde GitHub: reproduccion exacta aprobada.
 - Reproduccion por un tercero independiente: pendiente.
@@ -218,3 +274,48 @@ realizada por la desarrolladora, no por un tercero.
 - [Evidencia de cierre remoto](calidad/VALIDACION_REMOTA.md)
 
 La disponibilidad del 95% permanece sin acreditarse.
+
+## Seguimiento de correcciones de entregas anteriores
+
+| Defecto | Correccion | Commit asociado |
+|---|---|---|
+| D-02 / DEF-001 | Exclusion de metadatos del validador | [d1c5232](https://github.com/chareyesjaramillo17801-rgb/trusted-data-lab-colima/commit/d1c5232e00b6f28e62af6a4ed853262d915fe2c3) |
+| DEF-E0-003 | Reconocimiento de columna anio | [4939e15](https://github.com/chareyesjaramillo17801-rgb/trusted-data-lab-colima/commit/4939e155c94f7ecb9267f41a27ba56849b9e883b) |
+| DEF-E0-004 / DEF-002 | Correccion de indentacion | [7d36a33](https://github.com/chareyesjaramillo17801-rgb/trusted-data-lab-colima/commit/7d36a330a595700aead5be7ee608d4c296fe5077) |
+| DEF-E3-003 | Integridad de archivos Bronce | [8f2d3bf](https://github.com/chareyesjaramillo17801-rgb/trusted-data-lab-colima/commit/8f2d3bf8f8c586d36e00654f5dfd6ae6caa8deee) |
+
+Los identificadores historicos DEF-001 y DEF-002
+se concilian con el registro PSP consolidado.
+
+La consulta de GitHub realizada el 28 de noviembre
+de 2026 devolvio cero issues y pull requests abiertos.
+
+[Consulta de issues](https://github.com/chareyesjaramillo17801-rgb/trusted-data-lab-colima/issues).
+
+La ausencia de issues abiertos no implica que todos
+los hallazgos de auditoria esten cerrados.
+
+Consultar [respuesta a la auditoria](calidad/RESPUESTA_AUDITORIA.md)
+y [retrospectiva PSP](calidad/RETROSPECTIVA_PSP.md).
+
+## Validacion de la candidata complementaria
+
+Fecha: 2026-11-29 UTC.
+
+La candidata supero las pruebas en Windows y Linux.
+En Docker con Python 3.11.18 se aprobaron 55 pruebas,
+con cobertura de 68.09% y codigo de salida 0.
+
+Se reprodujeron exactamente los 772 registros publicados,
+se verificaron los diez archivos del paquete y se confirmo
+la completitud aplicable de Oro del 100%.
+
+Gitleaks no detecto secretos en el historial ni en
+la copia candidata.
+
+- [Validacion multiplataforma](calidad/VALIDACION_REMOTA.md)
+- [Registro Linux](../../resultados/calidad_e3/verificacion_linux_candidata_e3.log)
+- [Seguridad](calidad/SEGURIDAD_E3.md)
+
+La publicacion complementaria, su confirmacion remota
+y la creacion del tag e3 permanecen pendientes.

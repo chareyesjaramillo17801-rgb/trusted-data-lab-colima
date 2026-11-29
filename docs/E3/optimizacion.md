@@ -206,3 +206,164 @@ del Excel, no al tiempo integral del pipeline.
 
 Las mediciones secuenciales anteriores se conservan como
 evidencias históricas, no como resultados definitivos.
+
+## Optimizacion experimental del extractor SNIIV
+
+### Vinculacion con la auditoria cruzada
+
+Este experimento complementa el benchmark del pipeline
+Bronce-Plata-Oro y atiende las recomendaciones IN-03 e IN-04
+de la auditoria recibida: redundancia de capturas,
+validacion previa al almacenamiento y reintentos HTTP.
+
+### Diseno experimental
+
+- Fecha UTC: 2026-11-29T01:55:54.096737+00:00.
+- Version anterior: 6b53c73cc76119991445919b12223e5a9f084913.
+- Fuente fija: 2140 registros reales.
+- Veinte consultas normales por version, en orden alternado.
+- Una ejecucion de calentamiento excluida por version.
+- Cinco escenarios sinteticos de respuestas invalidas.
+- Un escenario HTTP 503, 503 y 200 por version.
+- Servidor HTTP local y almacenamiento temporal.
+- Sin solicitudes a la API gubernamental.
+- Mismo equipo e interprete para ambas versiones.
+
+Se ejecutaron las implementaciones reales de los extractores.
+Se adaptaron exclusivamente el destino, el reloj y la URL
+para aislar el experimento. El adaptador HTTP local conserva
+la politica de reintentos del extractor optimizado.
+
+### Resultados cuantitativos
+
+| Indicador | Antes | Despues |
+|---|---:|---:|
+| Consultas exitosas | 20/20 | 20/20 |
+| Tiempo promedio (ms) | 39.3413 | 95.1395 |
+| Mediana (ms) | 39.6080 | 97.4595 |
+| Archivos de datos | 20 | 1 |
+| Archivos de metadatos | 20 | 20 |
+| Bytes de datos | 9490460 | 474523 |
+| Bytes de metadatos | 5740 | 10324 |
+| Bytes totales | 9496200 | 484847 |
+| Rechazos correctos | 0/5 | 5/5 |
+| Archivos invalidos almacenados | 5 | 0 |
+| Recuperacion ante HTTP 503 | No | Si |
+| Registros por respuesta valida | 2140 | 2140 |
+
+### Interpretacion
+
+La reduccion de archivos y bytes de datos fue de
+95.0000%.
+
+La reduccion del almacenamiento total, incluyendo metadatos,
+fue de 94.8943%.
+
+El tiempo promedio de captura aumento 141.8309%,
+equivalente a 55.7982 ms adicionales.
+
+Este costo se acepta por las mejoras observadas en calidad,
+trazabilidad, almacenamiento y recuperacion ante fallos.
+
+Las cinco respuestas invalidas fueron almacenadas por la
+version anterior y rechazadas por la version optimizada.
+
+Ante dos respuestas HTTP 503 consecutivas, la version
+anterior fallo en el primer intento. La version optimizada
+recupero la captura en el tercer intento, conservando
+los 2140 registros validos.
+
+La deduplicacion conserva los metadatos de las veinte
+consultas exitosas y evita almacenar diecinueve copias
+innecesarias del mismo contenido.
+
+### Integridad y limitaciones
+
+Se verificaron las huellas canonicas de los archivos de
+datos generados y la conservacion de la fuente original.
+
+Los resultados representan un escenario HTTP local
+controlado. No demuestran la disponibilidad real de SNIIV
+ni una tasa general de recuperacion en produccion.
+
+El ahorro observado corresponde a respuestas identicas.
+Si el contenido cambia en cada consulta, el ahorro por
+deduplicacion sera diferente.
+
+Los cinco casos invalidos evaluados no constituyen una
+validacion exhaustiva de todos los errores posibles.
+
+La mejora temporal del pipeline completo y el incremento
+temporal del extractor son mediciones de procesos distintos.
+
+### Huellas de reproducibilidad
+
+- Extractor anterior: 2dd1320906e2bf797d95d7b1c5608646926bcf27005c364586dbc59dceeedecf.
+- Extractor optimizado: 9d9404e495e72cadd5df5658d09ef1602083a9f235af23c9eddff3bd95933d21.
+- Fuente experimental: d147db5df6ae7ac835532b84d45041a315a21e50e897ba78e434b8b7cd5a4273.
+
+### Evidencias
+
+- [Codigo experimental](../../experimentos/benchmark_extractor_e3.py).
+- [Mediciones individuales](../../resultados/calidad_e3/benchmark_extractor_e3.csv).
+- [Resumen comparativo](../../resultados/calidad_e3/resumen_extractor_e3.csv).
+- [Evaluacion de calidad](../../resultados/calidad_e3/calidad_extractor_e3.csv).
+- [Evaluacion de confiabilidad](../../resultados/calidad_e3/confiabilidad_extractor_e3.csv).
+- [Resultados completos](../../resultados/calidad_e3/benchmark_extractor_e3.json).
+
+### Reproduccion
+
+Desde la raiz del repositorio, con las dependencias E3
+instaladas y el historial Git disponible:
+
+    python -m experimentos.benchmark_extractor_e3
+
+Los tiempos pueden variar segun el equipo y la carga
+del sistema. Los resultados funcionales esperados son
+veinte consultas exitosas por version, veinte metadatos
+por version, cinco rechazos correctos en la version
+optimizada y recuperacion del escenario HTTP evaluado.
+
+### Revalidacion funcional del benchmark
+
+Fecha UTC: 2026-11-29T02:24:05.181553+00:00.
+
+Despues de corregir las observaciones Ruff I001, S102
+y BLE001, se repitio el experimento completo.
+
+| Indicador | Antes | Despues |
+|---|---:|---:|
+| Consultas exitosas | 20/20 | 20/20 |
+| Tiempo promedio (ms) | 35.3775 | 98.4301 |
+| Archivos de datos | 20 | 1 |
+| Archivos de metadatos | 20 | 20 |
+| Bytes totales | 9496200 | 484847 |
+| Rechazos correctos | 0/5 | 5/5 |
+| Archivos invalidos guardados | 5 | 0 |
+| Recuperacion HTTP 503 | No | Si |
+
+La reduccion de almacenamiento total se reprodujo:
+94.894305%.
+
+El incremento del tiempo promedio fue de 178.228133%.
+Los tiempos presentan variabilidad entre ejecuciones.
+
+La version optimizada recupero la consulta en tres
+intentos HTTP, con una duracion de 4.102464 segundos.
+
+Resultados adicionales:
+
+- Ruff: All checks passed.
+- Codigo de salida del experimento: 0.
+- Fuente original intacta.
+- Mediciones originales restauradas.
+- git diff --check sin observaciones.
+
+Se conservaron las mediciones de la primera ejecucion
+como evidencia cuantitativa principal. La segunda
+ejecucion constituye una revalidacion funcional.
+
+DEF-E3-004: corregido y revalidado localmente.
+
+La evidencia de esta segunda ejecucion procede de
+la salida de consola registrada durante el desarrollo.

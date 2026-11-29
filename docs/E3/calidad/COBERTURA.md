@@ -205,3 +205,35 @@ La reproduccion desde un clon limpio de GitHub
 tambien fue aprobada con 772 registros exactos.
 
 Evidencia: [GitHub Actions](https://github.com/chareyesjaramillo17801-rgb/trusted-data-lab-colima/actions).
+
+## Validacion integral de la candidata complementaria
+
+Fecha: 2026-11-29 UTC.
+
+| Indicador | Resultado |
+|---|---:|
+| Pruebas aprobadas | 55 |
+| Pruebas fallidas | 0 |
+| Advertencias | 14 |
+| Sentencias totales | 1451 |
+| Sentencias cubiertas | 988 |
+| Sentencias sin cubrir | 463 |
+| Cobertura | 68.09% |
+| Umbral | 60% |
+| Margen | 8.09 puntos porcentuales |
+| Tiempo de pruebas en Linux | 25.87 s |
+
+Alcance: pipeline y extractores.
+Entorno: Docker Linux, Python 3.11.18.
+Codigo de salida: 0.
+
+Esta medicion sustituye al 68.07% como indicador
+vigente de la candidata complementaria, sin modificar
+los resultados historicos.
+
+- [Cobertura candidata](../../../resultados/calidad_e3/cobertura_candidata_e3.json)
+- [Pruebas](../../../resultados/calidad_e3/pruebas_candidata_e3.xml)
+- [Registro Linux](../../../resultados/calidad_e3/verificacion_linux_candidata_e3.log)
+
+La confirmacion remota de esta candidata permanece
+pendiente de publicacion.

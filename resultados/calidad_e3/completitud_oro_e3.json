@@ -1,0 +1,167 @@
+{
+  "ejecutado_utc": "2026-11-29T02:19:18.593335+00:00",
+  "productos_evaluados": 8,
+  "reportes_auxiliares": [
+    {
+      "archivo": "diagnostico_preprocesamiento.json",
+      "json_valido": true,
+      "contenido_no_vacio": true,
+      "sha256": "96445daec523455af763353bae45958d9ff0d9861bc07d39d75cb1120b6e6b91"
+    },
+    {
+      "archivo": "diagnostico_series.json",
+      "json_valido": true,
+      "contenido_no_vacio": true,
+      "sha256": "ea461fb252e943a792dd4e022126d28a6b450ca6ac34f382001870958c74566d"
+    },
+    {
+      "archivo": "reporte_calidad.json",
+      "json_valido": true,
+      "contenido_no_vacio": true,
+      "sha256": "d4fdf97f6c0f1c2184483c41735f116af59378c8b8c901d3113b0a8e67c6795c"
+    }
+  ],
+  "geoespacial": {
+    "registros": 10,
+    "geometrias_nulas": 0,
+    "geometrias_vacias": 0,
+    "geometrias_invalidas": 0,
+    "crs": "EPSG:4326"
+  },
+  "filas_totales": 2940,
+  "celdas_totales": 57248,
+  "celdas_completas": 56892,
+  "celdas_aplicables": 56892,
+  "faltantes_totales": 356,
+  "faltantes_aplicables": 0,
+  "completitud_bruta_pct": 99.37814421464505,
+  "completitud_aplicable_pct": 100.0,
+  "productos": [
+    {
+      "producto": "registros_trimestrales.parquet",
+      "filas": 383,
+      "columnas": 10,
+      "celdas_totales": 3830,
+      "celdas_completas": 3830,
+      "faltantes_totales": 0,
+      "nulos_estructurales_justificados": 0,
+      "celdas_aplicables": 3830,
+      "faltantes_aplicables": 0,
+      "completitud_bruta_pct": 100.0,
+      "completitud_aplicable_pct": 100.0,
+      "sha256": "ac7ff1fa9fe5211925a972ea5e890379d7d4b1821684a8c3b128f2643e26ff7c"
+    },
+    {
+      "producto": "indice_shf_colima.parquet",
+      "filas": 258,
+      "columnas": 15,
+      "celdas_totales": 3870,
+      "celdas_completas": 3526,
+      "faltantes_totales": 344,
+      "nulos_estructurales_justificados": 344,
+      "celdas_aplicables": 3526,
+      "faltantes_aplicables": 0,
+      "completitud_bruta_pct": 91.11111111111111,
+      "completitud_aplicable_pct": 100.0,
+      "sha256": "5d89adf73355dd105ee24a97c722ffe52bcbde03de12733c7c92e6fe10a3ce69"
+    },
+    {
+      "producto": "comparacion_municipal.parquet",
+      "filas": 131,
+      "columnas": 16,
+      "celdas_totales": 2096,
+      "celdas_completas": 2096,
+      "faltantes_totales": 0,
+      "nulos_estructurales_justificados": 0,
+      "celdas_aplicables": 2096,
+      "faltantes_aplicables": 0,
+      "completitud_bruta_pct": 100.0,
+      "completitud_aplicable_pct": 100.0,
+      "sha256": "4649c7fd1ae52b11068453c3d1c39fbaec5a171a88c1e7d872f62d21208b0499"
+    },
+    {
+      "producto": "variables_analiticas_sniiv.parquet",
+      "filas": 2140,
+      "columnas": 22,
+      "celdas_totales": 47080,
+      "celdas_completas": 47080,
+      "faltantes_totales": 0,
+      "nulos_estructurales_justificados": 0,
+      "celdas_aplicables": 47080,
+      "faltantes_aplicables": 0,
+      "completitud_bruta_pct": 100.0,
+      "completitud_aplicable_pct": 100.0,
+      "sha256": "3d31fdeb736ebbdfbf0d9a58952a23fb13a6d5ebd005ac9fda4914d476f62850"
+    },
+    {
+      "producto": "comparacion_modelos.csv",
+      "filas": 8,
+      "columnas": 16,
+      "celdas_totales": 128,
+      "celdas_completas": 120,
+      "faltantes_totales": 8,
+      "nulos_estructurales_justificados": 8,
+      "celdas_aplicables": 120,
+      "faltantes_aplicables": 0,
+      "completitud_bruta_pct": 93.75,
+      "completitud_aplicable_pct": 100.0,
+      "sha256": "0d8ef1b989a34df1dc847ac166faee763ae3f1b2863992b681aecbbf11e91ba0"
+    },
+    {
+      "producto": "pronosticos_exploratorios.csv",
+      "filas": 8,
+      "columnas": 16,
+      "celdas_totales": 128,
+      "celdas_completas": 124,
+      "faltantes_totales": 4,
+      "nulos_estructurales_justificados": 4,
+      "celdas_aplicables": 124,
+      "faltantes_aplicables": 0,
+      "completitud_bruta_pct": 96.875,
+      "completitud_aplicable_pct": 100.0,
+      "sha256": "02539bcb7c048f0a0e0584ff3ccb27c4158bbb160161334239992f3635f93772"
+    },
+    {
+      "producto": "diagnostico_ampliado.csv",
+      "filas": 2,
+      "columnas": 18,
+      "celdas_totales": 36,
+      "celdas_completas": 36,
+      "faltantes_totales": 0,
+      "nulos_estructurales_justificados": 0,
+      "celdas_aplicables": 36,
+      "faltantes_aplicables": 0,
+      "completitud_bruta_pct": 100.0,
+      "completitud_aplicable_pct": 100.0,
+      "sha256": "671c74f128488f4d6e1c5c9bf4be92ffd11f90057d646a4d1689b8da4ca239a0"
+    },
+    {
+      "producto": "municipios_colima.geojson",
+      "filas": 10,
+      "columnas": 8,
+      "celdas_totales": 80,
+      "celdas_completas": 80,
+      "faltantes_totales": 0,
+      "nulos_estructurales_justificados": 0,
+      "celdas_aplicables": 80,
+      "faltantes_aplicables": 0,
+      "completitud_bruta_pct": 100.0,
+      "completitud_aplicable_pct": 100.0,
+      "sha256": "463a613eb5140d32eee532e827eab67a3c01fa10caa7cd8c54560280cc46a3f7"
+    }
+  ],
+  "umbral_pct": 95,
+  "productos_bajo_umbral_bruto": [
+    "indice_shf_colima.parquet",
+    "comparacion_modelos.csv"
+  ],
+  "productos_bajo_umbral_aplicable": [],
+  "limitaciones": [
+    "Completitud de celdas existentes, no cobertura temporal.",
+    "No equivale a una certificacion ISO/IEC 25012.",
+    "Los reportes JSON auxiliares se verifican por separado.",
+    "Backtesting no aplica a intervalos parametricos ARIMA.",
+    "La completitud global puede ocultar productos deficientes."
+  ],
+  "archivos_oro_intactos": true
+}

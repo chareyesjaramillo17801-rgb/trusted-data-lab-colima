@@ -1,0 +1,9 @@
+﻿producto,filas,columnas,celdas_totales,celdas_completas,faltantes_totales,nulos_estructurales_justificados,celdas_aplicables,faltantes_aplicables,completitud_bruta_pct,completitud_aplicable_pct,sha256
+registros_trimestrales.parquet,383,10,3830,3830,0,0,3830,0,100.0,100.0,ac7ff1fa9fe5211925a972ea5e890379d7d4b1821684a8c3b128f2643e26ff7c
+indice_shf_colima.parquet,258,15,3870,3526,344,344,3526,0,91.11111111111111,100.0,5d89adf73355dd105ee24a97c722ffe52bcbde03de12733c7c92e6fe10a3ce69
+comparacion_municipal.parquet,131,16,2096,2096,0,0,2096,0,100.0,100.0,4649c7fd1ae52b11068453c3d1c39fbaec5a171a88c1e7d872f62d21208b0499
+variables_analiticas_sniiv.parquet,2140,22,47080,47080,0,0,47080,0,100.0,100.0,3d31fdeb736ebbdfbf0d9a58952a23fb13a6d5ebd005ac9fda4914d476f62850
+comparacion_modelos.csv,8,16,128,120,8,8,120,0,93.75,100.0,0d8ef1b989a34df1dc847ac166faee763ae3f1b2863992b681aecbbf11e91ba0
+pronosticos_exploratorios.csv,8,16,128,124,4,4,124,0,96.875,100.0,02539bcb7c048f0a0e0584ff3ccb27c4158bbb160161334239992f3635f93772
+diagnostico_ampliado.csv,2,18,36,36,0,0,36,0,100.0,100.0,671c74f128488f4d6e1c5c9bf4be92ffd11f90057d646a4d1689b8da4ca239a0
+municipios_colima.geojson,10,8,80,80,0,0,80,0,100.0,100.0,463a613eb5140d32eee532e827eab67a3c01fa10caa7cd8c54560280cc46a3f7

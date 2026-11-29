@@ -1,4 +1,4 @@
-id,entrega,fecha_deteccion,fase_introduccion,fase_deteccion,defecto,severidad,estado,minutos_correccion,evidencia
+﻿id,entrega,fecha_deteccion,fase_introduccion,fase_deteccion,defecto,severidad,estado,minutos_correccion,evidencia
 D-01,E0,2026-11-09,Configuracion,Integracion,Reglas gitignore impedian incorporar Bronce,No clasificada,Corregido,,docs/psp.md
 D-02,E0,2026-11-09,Desarrollo,Validacion,Seleccion incorrecta de archivos JSON,No clasificada,Corregido,,docs/psp.md
 DEF-E1-001,E1,2026-11-13,Configuracion,Auditoria de dependencias,Restriccion de version de pytest incompatible con la correccion requerida,No clasificada,Corregido,,docs/relatoria-E1.md
@@ -6,3 +6,6 @@ DEF-E1-002,E1,2026-11-13,Desarrollo,Analisis estatico,Observaciones de Ruff,Meno
 DEF-E3-001,E3,2026-11-27,Optimizacion,Pruebas de robustez,Alteracion de tipos numericos en lotes mixtos,Mayor propuesta,Corregido y verificado,,docs/E3/DEF-E3-001.md
 DEF-E3-002,E3,2026-11-28,Desarrollo previo,Analisis estatico,Incumplimientos de estilo en extractores historicos,Menor,Corregido y verificado,,docs/E3/calidad/COBERTURA.md
 DEF-E3-003,E3,2026-11-28,Configuracion,Integracion continua,Normalizacion de saltos de linea altero SHA256 de fuente Bronce,Mayor,Cerrado: verificado local y remotamente,,docs/E3/calidad/DEF-E3-003.md
+DEF-E0-003,E0,2026-11-09,Codificacion,Validacion,El validador SNIIV no reconocia ano como nombre normalizado de la columna.,Menor,Corregido; evidencia historica Git,,Commit 4939e155c94f7ecb9267f41a27ba56849b9e883b
+DEF-E0-004,E0,2026-11-09,Codificacion,Pruebas de integracion,Bloque de validacion mensual fuera de main; NameError de columna_mes.,Mayor,Corregido; evidencia historica Git,,GitHub Actions #6; DEF-002 historico; commit 7d36a330a595700aead5be7ee608d4c296fe5077; docs/E1/SEGURIDAD_Y_CONFIABILIDAD.md
+DEF-E3-004,E3,2026-11-28,Codificacion,Analisis estatico,"Observaciones Ruff I001, S102 y BLE001 en el benchmark del extractor SNIIV.",Menor,Corregido y revalidado funcionalmente en local,,experimentos/benchmark_extractor_e3.py; docs/E3/optimizacion.md

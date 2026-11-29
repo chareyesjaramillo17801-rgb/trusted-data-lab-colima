@@ -57,5 +57,22 @@
       ],
       "sha256_origen": "4649c7fd1ae52b11068453c3d1c39fbaec5a171a88c1e7d872f62d21208b0499"
     }
-  ]
+  ],
+  "licencia": {
+    "aportaciones_originales": "CC BY 4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "alcance": "Aportaciones originales del proyecto",
+    "datos_institucionales": {
+      "SNIIV": {
+        "condicion": "Reutilizacion con atribucion",
+        "url": "https://sniiv.sedatu.gob.mx/Reporte/Datos_abiertos"
+      },
+      "SHF": {
+        "condicion": "Marco federal de datos abiertos con atribucion",
+        "url": "https://sidof.segob.gob.mx/notas/docFuente/5767742",
+        "licencia_individual_identificada": false
+      }
+    },
+    "documentacion": "LICENSE.md"
+  }
 }

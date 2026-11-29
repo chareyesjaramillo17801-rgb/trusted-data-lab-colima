@@ -1,4 +1,4 @@
-﻿# E3 - Analisis multivariado del mercado inmobiliario
+# E3 - Analisis multivariado del mercado inmobiliario
 
 ## 1. Objetivo
 
@@ -327,3 +327,140 @@ habitacional en dichos segmentos.
 Las comparaciones y variaciones anuales
 tambien estan condicionadas por la cobertura
 temporal disponible.
+
+
+## Interpretacion complementaria de los seis componentes
+
+Complemento de cumplimiento de la rubrica E3.
+
+Los nombres de negocio se asignan a los seis componentes
+a partir de las cargas factoriales observadas.
+No se modifica el PCA ni se recalculan sus resultados.
+
+| Componente | Nombre de negocio | Varianza explicada | Acumulada |
+|---|---|---:|---:|
+| PC1 | Nivel de precios y concentracion habitacional frente al volumen de registros | 46.4286% | 46.4286% |
+| PC2 | Dinamismo del mercado habitacional | 23.5531% | 69.9818% |
+| PC3 | Concentracion y crecimiento habitacional frente al aumento anual de precios | 13.9548% | 83.9365% |
+| PC4 | Concentracion habitacional frente a participacion del segmento medio | 6.8191% | 90.7556% |
+| PC5 | Volumen de registros frente al crecimiento habitacional | 5.9190% | 96.6747% |
+| PC6 | Nivel de precios frente a su crecimiento anual | 3.3253% | 100.0000% |
+
+### PC1: Nivel de precios y concentracion habitacional frente al volumen de registros
+
+Contrasta los niveles de precios, la participacion del segmento medio y la concentracion habitacional con el volumen de registros. Permite distinguir perfiles municipales de composicion y escala.
+
+Cargas factoriales ordenadas por magnitud absoluta:
+
+- `proporcion_media`: +0.7557.
+- `indice_shf`: +0.7507.
+- `concentracion_hhi`: +0.7316.
+- `viviendas`: -0.7163.
+- `variacion_anual_indice`: +0.6891.
+- `log_variacion_viviendas`: -0.3578.
+
+### PC2: Dinamismo del mercado habitacional
+
+Representa el dinamismo de los registros y de los precios. Permite identificar periodos con mayor actividad relativa en las variables analizadas.
+
+Cargas factoriales ordenadas por magnitud absoluta:
+
+- `log_variacion_viviendas`: +0.7659.
+- `variacion_anual_indice`: +0.5422.
+- `indice_shf`: +0.5255.
+- `viviendas`: +0.4702.
+- `proporcion_media`: -0.1866.
+- `concentracion_hhi`: -0.0222.
+
+### PC3: Concentracion y crecimiento habitacional frente al aumento anual de precios
+
+Relaciona positivamente la concentracion HHI, la participacion del segmento medio y el crecimiento de registros, en contraste con la variacion anual del indice SHF. Permite explorar perfiles de crecimiento y composicion distintos del encarecimiento anual.
+
+Cargas factoriales ordenadas por magnitud absoluta:
+
+- `concentracion_hhi`: +0.5304.
+- `proporcion_media`: +0.4230.
+- `log_variacion_viviendas`: +0.3894.
+- `variacion_anual_indice`: -0.3617.
+- `viviendas`: +0.2182.
+- `indice_shf`: -0.2169.
+
+### PC4: Concentracion habitacional frente a participacion del segmento medio
+
+Contrasta la concentracion habitacional con la participacion del segmento medio y el crecimiento de registros. Una puntuacion elevada no implica necesariamente mayor participacion del segmento medio.
+
+Cargas factoriales ordenadas por magnitud absoluta:
+
+- `concentracion_hhi`: +0.4062.
+- `proporcion_media`: -0.3783.
+- `log_variacion_viviendas`: -0.2339.
+- `viviendas`: +0.1917.
+- `indice_shf`: +0.0907.
+- `variacion_anual_indice`: -0.0374.
+
+### PC5: Volumen de registros frente al crecimiento habitacional
+
+Contrasta el volumen de registros con su crecimiento anual transformado. Permite distinguir periodos con un volumen relativamente alto, pero menor crecimiento relativo.
+
+Cargas factoriales ordenadas por magnitud absoluta:
+
+- `viviendas`: +0.4250.
+- `log_variacion_viviendas`: -0.2797.
+- `proporcion_media`: +0.2653.
+- `variacion_anual_indice`: +0.1251.
+- `concentracion_hhi`: -0.1005.
+- `indice_shf`: -0.0116.
+
+### PC6: Nivel de precios frente a su crecimiento anual
+
+Contrasta el nivel del indice SHF con su variacion anual. Permite explorar diferencias entre el nivel acumulado de precios y su ritmo de crecimiento reciente.
+
+Cargas factoriales ordenadas por magnitud absoluta:
+
+- `indice_shf`: +0.3238.
+- `variacion_anual_indice`: -0.2887.
+- `concentracion_hhi`: -0.0892.
+- `proporcion_media`: +0.0418.
+- `viviendas`: +0.0284.
+- `log_variacion_viviendas`: -0.0276.
+
+### Alcance de la interpretacion
+
+Las cargas expresan asociaciones entre las variables y los
+componentes; no demuestran relaciones causales.
+El signo de un componente principal puede invertirse sin
+alterar su significado estadistico.
+
+PC1 y PC2 explican conjuntamente el 69.9818% de la varianza
+y son los utilizados en el mapa factorial del tablero.
+PC3 eleva la varianza acumulada al 83.9365%.
+PC3 a PC6 complementan la interpretacion, pero no forman
+parte de la proyeccion bidimensional publicada.
+
+Los componentes de menor varianza deben interpretarse
+con cautela. Sus nombres son descriptivos y no constituyen
+indicadores oficiales ni recomendaciones de inversion.
+
+### Interpretacion del biplot
+
+Las flechas representan las cargas de las variables en
+los dos primeros componentes. Las orientaciones similares
+sugieren asociaciones positivas en esta proyeccion;
+las orientaciones opuestas sugieren contrastes.
+
+La proyeccion muestra que el indice SHF y su variacion anual
+presentan orientaciones similares. El segmento medio y el
+HHI se relacionan principalmente con PC1, mientras que el
+crecimiento de registros presenta una carga positiva
+destacada en PC2.
+
+Estas relaciones deben contrastarse con la matriz de
+correlaciones, porque la proyeccion conserva aproximadamente
+el 70% de la variabilidad y no toda la informacion original.
+
+### Evidencias
+
+- [Cargas factoriales](../../../resultados/estadistica_e3/pca_cargas.csv)
+- [Varianza explicada](../../../resultados/estadistica_e3/pca_varianza.csv)
+- [Biplot](../../../resultados/estadistica_e3/05_biplot.png)
+- [Scree plot](../../../resultados/estadistica_e3/01_scree_plot.png)

@@ -43,3 +43,27 @@ python -m pipeline.analisis_e1
 ```
 
 Para auditar dependencias localmente, instalar `pip-audit` y ejecutar `python -m pip_audit -r requirements-e1.txt`.
+
+## Actualizacion de seguimiento E3
+
+Fecha de revision: 28 de noviembre de 2026.
+
+Los pendientes descritos anteriormente corresponden
+al corte historico de preparacion de E1.
+
+La documentacion posterior acredita:
+
+- Escaneo del historial mediante Gitleaks.
+- Respaldo de Bronce y comprobacion de restauracion.
+- Despliegue posterior del dashboard.
+- Ampliacion de pruebas automatizadas y controles de calidad.
+- Consolidacion retrospectiva de registros PSP durante E3.
+
+Consultar [Seguridad y confiabilidad](SEGURIDAD_Y_CONFIABILIDAD.md).
+
+Estas evidencias posteriores no modifican los resultados
+historicos ni acreditan retroactivamente todos los
+requisitos de E1.
+
+No se declara completado un plan SQA IEEE 730 formal
+ni una bitacora PSP historica completamente cronometrada.

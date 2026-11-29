@@ -1,4 +1,4 @@
-﻿# Tendencias de Calidad de Software
+# Tendencias de Calidad de Software
 
 ## DataOps
 
@@ -22,7 +22,8 @@ y trazabilidad de los datos.
 
 El observatorio cuenta con reportes de calidad,
 diagnosticos temporales, hashes y registros
-de rendimiento.
+de rendimiento. Tambien incorpora mediciones
+de completitud, cobertura diaria y redundancia.
 
 Se propone incorporar alertas automaticas
 ante capturas fallidas, cambios inesperados
@@ -37,9 +38,12 @@ El proyecto incorpora auditoria de dependencias,
 control de versiones y permisos diferenciados
 en GitHub Actions.
 
-Se requiere consolidar el escaneo automatico
-de secretos, la gestion de configuraciones
-seguras y la verificacion de respaldos.
+El escaneo automatico de secretos mediante Gitleaks
+ya fue incorporado a GitHub Actions y aprobado
+en la validacion remota previa.
+
+Se requiere mantener estos controles y completar
+la verificacion independiente de recuperacion.
 
 ## Gobernanza de inteligencia artificial
 

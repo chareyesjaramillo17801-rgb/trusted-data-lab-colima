@@ -2,38 +2,44 @@
 
 Proyecto: Observatorio inmobiliario de Colima.
 Modalidad: individual.
-Fecha de corte: 28 de noviembre de 2026.
+Corte: 2026-11-28, 20:19, hora local.
 
 ## 1. Objetivo
 
-Evaluar la evolucion del proceso personal de
-desarrollo mediante el registro de tiempos,
-defectos, fases, acciones correctivas y resultados
-de las pruebas automatizadas.
+Evaluar el proceso personal de desarrollo mediante
+tiempos, defectos, fases y acciones correctivas.
 
-## 2. Registro de tiempo
+## 2. Tiempo de desarrollo
 
-| Entrega | Horas retrospectivas | Minutos |
+| Entrega | Horas y minutos | Minutos |
 |---|---:|---:|
-| E0 | 8.25 | 495 |
-| E1 | 8 | 480 |
-| E2 | 6 | 360 |
-| E3 (corte 13:03) | 6.05 | 363 |
-| Subtotal E0-E2 | 22.25 | 1335 |
-| Total provisional E0-E3 | 28.30 | 1698 |
+| E0 | 8 h 15 min | 495 |
+| E1 | 8 h 0 min | 480 |
+| E2 | 6 h 0 min | 360 |
+| E3 | 11 h 19 min | 679 |
+| Total provisional | 33 h 34 min | 2014 |
 
-Los tiempos de E0, E1 y E2 son estimaciones
-retrospectivas. No fueron medidos con cronometro.
+### Reconstruccion del tiempo E3
 
-No existe una distribucion verificable por fase
-para E1 y E2, por lo que se registran como
-actividades multifase.
+- Inicio: 27 de noviembre, 21:00.
+- Primer corte: 28 de noviembre, 13:03.
+- Descanso inicial estimado: 10 horas.
+- Trabajo efectivo inicial: 363 minutos.
+- Segundo corte: 28 de noviembre, 20:19.
+- Tiempo adicional transcurrido: 436 minutos.
+- Descanso adicional informado: 120 minutos.
+- Trabajo adicional estimado: 316 minutos.
+- Total efectivo E3: 679 minutos.
 
-Tampoco existen estimaciones previas completas
-que permitan calcular desviaciones entre tiempo
-planeado y tiempo ejecutado.
+Los tiempos fueron proporcionados retrospectivamente.
+No corresponden a cronometraje continuo.
+El trabajo posterior al corte no esta contabilizado.
 
-## 3. Evolucion de las pruebas
+No existen estimaciones previas completas para
+calcular desviaciones entre lo planeado y ejecutado.
+No se inventa una distribucion por fases.
+
+## 3. Evolucion de pruebas y cobertura
 
 | Entrega | Pruebas aprobadas |
 |---|---:|
@@ -41,165 +47,130 @@ planeado y tiempo ejecutado.
 | E2 | 12 |
 | E3 | 55 |
 
-En E3 se alcanzo una cobertura ampliada de
-68.07%, considerando pipeline y extractores.
+Cobertura E3: 68.0689655% de pipeline y extractores.
+987 sentencias cubiertas de 1450.
+463 sentencias sin cubrir.
+Umbral requerido: 60%.
+Margen: 8.0689655 puntos porcentuales.
 
-El objetivo minimo de 60% fue superado
-por 8.07 puntos porcentuales.
+## 4. Defectos registrados y corregidos
 
-## 4. Defectos introducidos y removidos
+| Entrega | Registrados | Corregidos |
+|---|---:|---:|
+| E0 | 4 | 4 |
+| E1 | 2 | 2 |
+| E2 | Sin registro verificable | N/D |
+| E3 | 4 | 4 |
+| Total documentado | 10 | 10 |
 
-Se consolidaron siete registros documentales
-de defectos o grupos de incumplimientos:
+La ausencia de registros E2 no demuestra
+ausencia de defectos durante esa entrega.
 
-- E0: dos defectos.
-- E1: dos registros retrospectivos.
-- E2: sin conteo PSP verificable.
-- E3: tres registros.
-
-La ausencia de registros E2 no significa
-que no hayan existido defectos.
-
-Los identificadores asignados retrospectivamente
-permiten relacionar las incidencias con sus
-evidencias originales.
-
-## 5. Analisis por fases
-
-| Fase | Incidencia | Accion correctiva |
+| ID | Defecto | Estado |
 |---|---|---|
-| Configuracion | Exclusiones incorrectas de Git | Ajustar gitignore |
-| Desarrollo | Seleccion incorrecta de JSON | Filtrar archivos auxiliares |
-| Dependencias | Restriccion de pytest | Actualizar dependencia |
-| Optimizacion | Alteracion de tipos numericos | Restaurar tipos tras validacion |
-| Analisis estatico | Incumplimientos de estilo | Aplicar Ruff y verificar |
-| Pruebas | Cobertura insuficiente | Incorporar pruebas de integracion |
-| Configuracion Git | Alteracion de integridad Bronce | Preservar bytes originales y verificar SHA256 |
+| D-01 | Reglas gitignore impedian incorporar Bronce | Corregido |
+| D-02 | Seleccion incorrecta de archivos JSON | Corregido |
+| DEF-E1-001 | Restriccion de version de pytest incompatible con la correccion requerida | Corregido |
+| DEF-E1-002 | Observaciones de Ruff | Corregido |
+| DEF-E3-001 | Alteracion de tipos numericos en lotes mixtos | Corregido y verificado |
+| DEF-E3-002 | Incumplimientos de estilo en extractores historicos | Corregido y verificado |
+| DEF-E3-003 | Normalizacion de saltos de linea altero SHA256 de fuente Bronce | Cerrado: verificado local y remotamente |
+| DEF-E0-003 | El validador SNIIV no reconocia ano como nombre normalizado de la columna. | Corregido; evidencia historica Git |
+| DEF-E0-004 | Bloque de validacion mensual fuera de main; NameError de columna_mes. | Corregido; evidencia historica Git |
+| DEF-E3-004 | Observaciones Ruff I001, S102 y BLE001 en el benchmark del extractor SNIIV. | Corregido y revalidado funcionalmente en local |
 
-La cobertura insuficiente se registra como
-una brecha del proceso y no como un defecto
-funcional adicional del software.
+## 5. Distribucion por fase
 
-## 6. Rendimiento de las revisiones
+### Fases de introduccion registradas
 
-No es posible calcular el review yield formal
-de PSP porque no existe un registro completo
-de defectos introducidos y removidos por fase.
+| Fase | Incidencias |
+|---|---:|
+| Codificacion | 3 |
+| Configuracion | 3 |
+| Desarrollo | 2 |
+| Desarrollo previo | 1 |
+| Optimizacion | 1 |
 
-Tampoco se dispone de tiempos individuales
-de correccion para calcular productividad
-o costo de remocion de defectos.
+### Fases de deteccion registradas
 
-Los registros consolidados muestran acciones
-correctivas documentadas, pero no representan
-la totalidad de los defectos del proyecto.
+| Fase | Incidencias |
+|---|---:|
+| Analisis estatico | 3 |
+| Auditoria de dependencias | 1 |
+| Integracion | 1 |
+| Integracion continua | 1 |
+| Pruebas de integracion | 1 |
+| Pruebas de robustez | 1 |
+| Validacion | 2 |
+
+Las clasificaciones recuperadas son retrospectivas.
+La fase de deteccion no equivale necesariamente
+a la fase de remocion.
+
+## 6. Indicadores PSP
+
+| Indicador | Resultado |
+|---|---|
+| Correccion de incidencias documentadas | 10/10 = 100% |
+| Defectos documentados pendientes | 0 |
+| Desviacion de tiempo planeado frente a real | N/D |
+| Tiempo medio de correccion | N/D |
+| Review yield formal | N/D |
+
+La tasa de correccion se limita al inventario
+documentado y no equivale al review yield.
+
+El review yield requiere conocer los defectos
+removidos durante una revision y los existentes
+al comenzar dicha revision.
+
+No existen registros completos para calcularlo.
+Tampoco se conocen todos los tiempos de remocion.
 
 ## 7. Aprendizajes
 
-E0 permitio identificar la importancia de
-configurar correctamente el repositorio y
-seleccionar las fuentes de datos.
+- E0: configuracion y seleccion correcta de fuentes.
+- E1: validaciones, cuarentena y pruebas.
+- E2: experimentacion, linaje y calidad.
+- E3: robustez, integracion, reproduccion y seguridad.
 
-E1 incorporo validaciones, cuarentena,
-pruebas y auditoria de dependencias.
-
-E2 amplio el alcance hacia experimentacion,
-linaje, geoespacial y evaluacion de calidad.
-
-E3 fortalecio la prevencion de regresiones
-mediante pruebas de robustez, integracion,
-reproduccion y una puerta de cobertura.
+La recuperacion historica permitio identificar
+dos defectos adicionales de E0 y uno de E3.
 
 ## 8. Plan de mejora personal
 
-- Registrar tiempos al iniciar y finalizar
-  cada actividad.
-- Separar tiempo estimado y tiempo ejecutado.
-- Registrar interrupciones.
-- Asignar identificadores a los defectos
-  desde el momento de su deteccion.
-- Documentar fases de introduccion y remocion.
-- Registrar el tiempo de correccion.
-- Mantener pruebas de regresion.
-- Revisar cobertura y calidad en cada cambio.
+- Estimar tiempos antes de cada actividad.
+- Registrar inicio, fin e interrupciones.
+- Separar estimaciones y tiempos ejecutados.
+- Registrar introduccion, deteccion y remocion.
+- Medir el tiempo de correccion de cada defecto.
+- Realizar revisiones antes de las pruebas.
+- Mantener pruebas de regresion y cobertura.
 
 ## 9. Evidencias
 
-- calidad/tiempo-individual.csv
-- calidad/defectos-individual.csv
-- calidad/psp-tiempos-e0-e3.csv
-- calidad/psp-defectos-e0-e3.csv
-- docs/psp.md
-- docs/relatoria-E1.md
-- docs/relatoria-E2.md
-- docs/E3/DEF-E3-001.md
-- docs/E3/calidad/DEF-E3-003.md
-- docs/E3/calidad/COBERTURA.md
-- resultados/calidad_e3/cobertura_ampliada.json
+- [Tiempos consolidados](../../../calidad/psp-tiempos-e0-e3.csv).
+- [Defectos consolidados](../../../calidad/psp-defectos-e0-e3.csv).
+- [Registro original PSP](../../psp.md).
+- [Relatoria E1](../../relatoria-E1.md).
+- [Relatoria E2](../../relatoria-E2.md).
+- [Seguridad E1](../../E1/SEGURIDAD_Y_CONFIABILIDAD.md).
+- [Cobertura E3](COBERTURA.md).
+- [Reporte de cobertura](../../../resultados/calidad_e3/cobertura_final.json).
+- [DEF-E3-001](../DEF-E3-001.md).
+- [DEF-E3-003](DEF-E3-003.md).
+- [Optimizacion y DEF-E3-004](../optimizacion.md).
 
 ## 10. Conclusion
 
-Se observa una evolucion favorable en la
-formalizacion de pruebas y controles de calidad.
+Se observa una mejora en las practicas de calidad
+y prevencion de regresiones durante E0-E3.
 
-La principal debilidad del proceso personal
-es la ausencia de registros contemporaneos
-y completos de tiempos y defectos.
+Los diez registros de defectos cuentan con
+acciones correctivas documentadas.
 
-El hallazgo IN-08 se atiende parcialmente
-mediante la consolidacion de evidencias y
-la definicion de un registro estructurado.
+El hallazgo IN-08 se atiende parcialmente mediante
+la consolidacion de registros y el plan de mejora.
 
-No se declara cumplimiento integral de PSP
-ni se presentan metricas sin evidencia.
-
-## Actualizacion del tiempo E3
-
-- Inicio: 11/27/2026 21:00:00
-- Corte provisional: 11/28/2026 12:31:40
-- Descanso aproximado: 10 horas.
-- Trabajo efectivo estimado E3: 6 horas.
-- Minutos efectivos E3: 360.
-- Tiempo acumulado E0-E3: 28.25 horas.
-- Minutos acumulados: 1695.
-
-La estimacion fue proporcionada por la estudiante
-y calculada descontando el descanso reportado.
-
-El tiempo es provisional porque E3 continua
-en desarrollo. No corresponde a un cronometraje
-formal por actividad o fase.
-
-## Correccion del calculo retrospectivo
-
-Corte: 2026-11-28 12:31:40, hora local.
-
-- Tiempo efectivo estimado E3: 332 minutos.
-- Tiempo acumulado E0-E3: 1667 minutos.
-- Equivalente acumulado: 27 horas y 47 minutos.
-
-Esta correccion sustituye el calculo anterior
-de 360 minutos. El tiempo sigue siendo provisional.
-
-## Actualizacion del registro temporal
-
-Corte: 28 de noviembre de 2026, 13:03 hora local.
-
-- Inicio E3: 27 de noviembre, 21:00.
-- Descanso aproximado: 10 horas.
-- Tiempo estimado E3: 363 minutos (6 h 3 min).
-- Tiempo acumulado E0-E3: 1698 minutos (28 h 18 min).
-
-Este registro sustituye los cortes temporales anteriores.
-Los tiempos son estimaciones retrospectivas, no mediciones
-continuas mediante cronometro.
-
-Resultados de calidad al corte:
-
-- 55 pruebas aprobadas.
-- Cobertura integral: 68.07%.
-- 1450 instrucciones analizadas.
-- 987 instrucciones cubiertas.
-- 463 instrucciones sin cubrir.
-- Cero vulnerabilidades conocidas segun pip-audit.
-- Analisis estatico Ruff aprobado.
+La ausencia de registros contemporaneos completos
+impide acreditar el cumplimiento integral de PSP.

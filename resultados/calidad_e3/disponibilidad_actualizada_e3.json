@@ -1,0 +1,163 @@
+{
+  "evaluado_utc": "2026-11-29T02:30:04.611507+00:00",
+  "inicio_inclusivo_utc": "2026-11-15T00:00:00+00:00",
+  "fin_exclusivo_utc": "2026-11-29T00:00:00+00:00",
+  "historial_total": {
+    "ejecuciones": 29,
+    "estados": {
+      "success": 26,
+      "failure": 3
+    },
+    "exitosas": 26,
+    "exito_pct": 89.65517241379311
+  },
+  "historial_programado": {
+    "ejecuciones": 19,
+    "estados": {
+      "success": 18,
+      "failure": 1
+    },
+    "exitosas": 18,
+    "exito_pct": 94.73684210526316
+  },
+  "ventana_14_dias": {
+    "ejecuciones": 14,
+    "estados": {
+      "success": 13,
+      "failure": 1
+    },
+    "exitosas": 13,
+    "exito_pct": 92.85714285714286
+  },
+  "dias_con_captura_exitosa": 12,
+  "cobertura_diaria_pct": 85.71428571428571,
+  "umbral_pct": 95,
+  "disponibilidad_temporal_acreditada": false,
+  "limitacion": "Exito de ejecuciones y cobertura diaria no equivalen a disponibilidad temporal.",
+  "detalle_diario": [
+    {
+      "fecha_utc": "2026-11-15",
+      "ejecuciones": 1,
+      "estados": {
+        "success": 1
+      },
+      "exitosas": 1,
+      "exito_pct": 100.0
+    },
+    {
+      "fecha_utc": "2026-11-16",
+      "ejecuciones": 1,
+      "estados": {
+        "success": 1
+      },
+      "exitosas": 1,
+      "exito_pct": 100.0
+    },
+    {
+      "fecha_utc": "2026-11-17",
+      "ejecuciones": 1,
+      "estados": {
+        "success": 1
+      },
+      "exitosas": 1,
+      "exito_pct": 100.0
+    },
+    {
+      "fecha_utc": "2026-11-18",
+      "ejecuciones": 1,
+      "estados": {
+        "failure": 1
+      },
+      "exitosas": 0,
+      "exito_pct": 0.0
+    },
+    {
+      "fecha_utc": "2026-11-19",
+      "ejecuciones": 1,
+      "estados": {
+        "success": 1
+      },
+      "exitosas": 1,
+      "exito_pct": 100.0
+    },
+    {
+      "fecha_utc": "2026-11-20",
+      "ejecuciones": 1,
+      "estados": {
+        "success": 1
+      },
+      "exitosas": 1,
+      "exito_pct": 100.0
+    },
+    {
+      "fecha_utc": "2026-11-21",
+      "ejecuciones": 1,
+      "estados": {
+        "success": 1
+      },
+      "exitosas": 1,
+      "exito_pct": 100.0
+    },
+    {
+      "fecha_utc": "2026-11-22",
+      "ejecuciones": 1,
+      "estados": {
+        "success": 1
+      },
+      "exitosas": 1,
+      "exito_pct": 100.0
+    },
+    {
+      "fecha_utc": "2026-11-23",
+      "ejecuciones": 0,
+      "estados": {},
+      "exitosas": 0,
+      "exito_pct": null
+    },
+    {
+      "fecha_utc": "2026-11-24",
+      "ejecuciones": 2,
+      "estados": {
+        "success": 2
+      },
+      "exitosas": 2,
+      "exito_pct": 100.0
+    },
+    {
+      "fecha_utc": "2026-11-25",
+      "ejecuciones": 1,
+      "estados": {
+        "success": 1
+      },
+      "exitosas": 1,
+      "exito_pct": 100.0
+    },
+    {
+      "fecha_utc": "2026-11-26",
+      "ejecuciones": 1,
+      "estados": {
+        "success": 1
+      },
+      "exitosas": 1,
+      "exito_pct": 100.0
+    },
+    {
+      "fecha_utc": "2026-11-27",
+      "ejecuciones": 1,
+      "estados": {
+        "success": 1
+      },
+      "exitosas": 1,
+      "exito_pct": 100.0
+    },
+    {
+      "fecha_utc": "2026-11-28",
+      "ejecuciones": 1,
+      "estados": {
+        "success": 1
+      },
+      "exitosas": 1,
+      "exito_pct": 100.0
+    }
+  ]
+}

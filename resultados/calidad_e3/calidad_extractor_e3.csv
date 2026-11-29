@@ -1,0 +1,11 @@
+﻿caso,version,error,archivos_invalidos_guardados,rechazo_correcto
+respuesta_vacia,antes,,1,False
+respuesta_vacia,despues,ValueError,0,True
+campo_ausente,antes,,1,False
+campo_ausente,despues,ValueError,0,True
+viviendas_negativas,antes,,1,False
+viviendas_negativas,despues,ValueError,0,True
+clave_duplicada,antes,,1,False
+clave_duplicada,despues,ValueError,0,True
+estado_incorrecto,antes,,1,False
+estado_incorrecto,despues,ValueError,0,True

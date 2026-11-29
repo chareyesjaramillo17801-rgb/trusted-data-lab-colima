@@ -79,3 +79,23 @@ sin detectar secretos y concluyo con codigo 0.
 La reproduccion desde un clon limpio fue aprobada.
 Esto no sustituye una restauracion de respaldo
 realizada por un tercero independiente.
+
+## Escaneo de la candidata complementaria E3
+
+Fecha: 2026-11-29 UTC.
+Herramienta: Gitleaks 8.30.1.
+
+| Indicador | Historial | Candidata |
+|---|---:|---:|
+| Commits | 89 | No aplica |
+| Bytes analizados | 16574144 | 17271181 |
+| Duracion en segundos | 1.72 | 0.377 |
+| Secretos detectados | 0 | 0 |
+| Codigo de salida | 0 | 0 |
+
+- [Historial](../../../resultados/calidad_e3/gitleaks_historial_candidata_e3.json)
+- [Candidata](../../../resultados/calidad_e3/gitleaks_candidata_e3.json)
+
+Ambos reportes contienen una lista vacia de hallazgos.
+El resultado corresponde a un escaneo local, no a
+una nueva ejecucion remota.

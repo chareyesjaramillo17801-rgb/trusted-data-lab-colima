@@ -1,0 +1,3 @@
+﻿version,intentos_http,recuperado,error,segundos,archivos_datos
+antes,1,False,HTTPError,0.02579859999968903,0
+despues,3,True,,4.09113019999495,1

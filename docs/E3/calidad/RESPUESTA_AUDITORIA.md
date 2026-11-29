@@ -76,7 +76,7 @@ Corte: 28 de noviembre de 2026.
 - IN-05: 55 pruebas aprobadas en Windows y Docker Linux,
   cobertura de 68.07% y reproduccion exacta de 772 registros.
   CI remoto aprobado y clon limpio reproducido.
-- IN-08: siete defectos documentados. El tiempo de correccion
+- IN-08: siete defectos documentados en el corte inicial. El tiempo de correccion
   individual y el review yield formal siguen sin acreditarse.
 - IN-09: Gitleaks no detecto secretos en 86 commits ni en
   la copia candidata. CI aprobado; recuperacion por tercero pendiente.
@@ -116,3 +116,54 @@ No existen hallazgos criticos abiertos de la auditoria recibida.
 
 No se declara el cierre total de la auditoria.
 La evidencia remota se registra en VALIDACION_REMOTA.md.
+
+## Seguimiento complementario previo a la entrega definitiva
+
+Corte de evaluacion: 2026-11-29 UTC.
+
+| ID | Evidencia complementaria | Estado actualizado |
+|---|---|---|
+| IN-01 | 13 de 14 ejecuciones exitosas; 12 de 14 dias con captura exitosa | Abierto: disponibilidad temporal del 95% no acreditada |
+| IN-02 | 191 de 383 observaciones trimestrales con menos de tres meses observados | Parcial: limitaciones de origen documentadas |
+| IN-03 | Benchmark controlado: 20 archivos de datos antes y uno despues; reduccion del 95% | Correccion verificada; seguimiento operativo |
+| IN-04 | Cinco entradas invalidas rechazadas y recuperacion ante HTTP 503 | Parcial: falta ampliar controles de todos los extractores |
+| IN-05 | Validacion previa de 55 pruebas, cobertura de 68.07%, CI aprobado y reproduccion de 772 registros | Acciones principales verificadas; validacion definitiva pendiente |
+| IN-06 | README, datasheet, licencia, estadistica y documentos de calidad actualizados | Parcial: conciliacion historica y revision definitiva pendientes |
+| IN-07 | Diccionario ampliado de siete productos tabulares y 113 campos | Atendido en el alcance evaluado |
+| IN-08 | Diez defectos documentados y retrospectiva PSP E0-E3 | Parcial: tiempos retrospectivos y review yield no acreditado |
+| IN-09 | Gitleaks local y remoto aprobado en la version previa | Parcial: recuperacion independiente pendiente |
+
+### Evidencias complementarias
+
+- [Disponibilidad actualizada](DISPONIBILIDAD_E3.md).
+- [Optimizacion del pipeline y extractor](../optimizacion.md).
+- [Completitud integral de Oro](COMPLETITUD_ORO.md).
+- [Retrospectiva PSP](RETROSPECTIVA_PSP.md).
+- [Datasheet actualizado](../datasheet.md).
+- [README principal](../../../README.md).
+- [Benchmark del extractor](../../../resultados/calidad_e3/benchmark_extractor_e3.json).
+- [Diccionario ampliado](../../../resultados/calidad_e3/diccionario_oro_ampliado.csv).
+- [Validacion remota previa](VALIDACION_REMOTA.md).
+
+### Balance actualizado
+
+Se conservan los nueve hallazgos originales:
+cero criticos, uno mayor y ocho menores.
+
+Los nueve cuentan con acciones y evidencias de seguimiento.
+
+El benchmark del extractor utiliza respuestas controladas
+en un servidor local. No demuestra disponibilidad real
+del servicio externo.
+
+La completitud aplicable del 100% no implica cobertura
+temporal o geografica exhaustiva.
+
+Los diez defectos PSP corresponden al desarrollo del
+proyecto y no sustituyen los nueve hallazgos de auditoria.
+
+No se declara el cierre total de la auditoria ni se
+considera acreditado el umbral de disponibilidad.
+
+La version definitiva requiere una nueva verificacion
+integral antes de su publicacion.

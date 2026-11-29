@@ -54,3 +54,5 @@ tests/test_structure.py -text
 
 # Preservacion de fuentes originales Bronce
 data/bronce/** -text
+calidad/completitud_oro_e3.py -text
+experimentos/benchmark_extractor_e3.py -text

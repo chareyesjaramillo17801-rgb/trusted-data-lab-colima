@@ -1,11 +1,11 @@
-﻿"id","entrega","fecha_inicio","fecha_fin","fase","minutos_estimados","minutos_cronometrados","tipo_registro","actividad"
-"T-001","E0","2026-11-09","2026-11-09","Configuracion","60","","Retrospectivo","Configuracion de GitHub y estructura"
-"T-002","E0","2026-11-09","2026-11-09","Desarrollo y pruebas","120","","Retrospectivo","Extractor SNIIV"
-"T-003","E0","2026-11-09","2026-11-09","Desarrollo y pruebas","120","","Retrospectivo","Incorporacion y validacion SHF"
-"T-004","E0","2026-11-09","2026-11-09","Documentacion","60","","Retrospectivo","Planteamiento y ficha E0"
-"T-005","E0","2026-11-09","2026-11-09","Automatizacion","60","","Retrospectivo","GitHub Actions"
-"T-006","E0","2026-11-09","2026-11-09","Revision","60","","Retrospectivo","Etica y legalidad"
-"T-007","E0","2026-11-09","2026-11-09","Requisitos","15","","Retrospectivo","Entrevista exploratoria"
-"T-008","E1","2026-11-13","2026-11-13","Multifase","480","","Retrospectivo","Desarrollo integral E1"
-"T-009","E2","2026-11-22","2026-11-23","Multifase","360","","Retrospectivo","Desarrollo integral E2"
-"T-010","E3","2026-11-27","2026-11-28","Multifase","363","","Retrospectivo provisional","Desarrollo integral E3"
+﻿id,entrega,fecha_inicio,fecha_fin,fase,minutos_estimados,minutos_cronometrados,tipo_registro,actividad
+T-001,E0,2026-11-09,2026-11-09,Configuracion,60,,Retrospectivo,Configuracion de GitHub y estructura
+T-002,E0,2026-11-09,2026-11-09,Desarrollo y pruebas,120,,Retrospectivo,Extractor SNIIV
+T-003,E0,2026-11-09,2026-11-09,Desarrollo y pruebas,120,,Retrospectivo,Incorporacion y validacion SHF
+T-004,E0,2026-11-09,2026-11-09,Documentacion,60,,Retrospectivo,Planteamiento y ficha E0
+T-005,E0,2026-11-09,2026-11-09,Automatizacion,60,,Retrospectivo,GitHub Actions
+T-006,E0,2026-11-09,2026-11-09,Revision,60,,Retrospectivo,Etica y legalidad
+T-007,E0,2026-11-09,2026-11-09,Requisitos,15,,Retrospectivo,Entrevista exploratoria
+T-008,E1,2026-11-13,2026-11-13,Multifase,480,,Retrospectivo,Desarrollo integral E1
+T-009,E2,2026-11-22,2026-11-23,Multifase,360,,Retrospectivo,Desarrollo integral E2
+T-010,E3,2026-11-27,2026-11-28,Multifase,679,,Retrospectivo provisional,Desarrollo integral E3; corte 20:19; 12 horas de descanso acumulado

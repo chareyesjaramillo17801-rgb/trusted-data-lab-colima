@@ -1,4 +1,4 @@
-﻿"""Generacion del paquete de datos curados E3."""
+"""Generacion del paquete de datos curados E3."""
 
 import hashlib
 import json
@@ -30,6 +30,25 @@ DATASETS = {
 }
 
 
+LICENCIA = {
+    "aportaciones_originales": "CC BY 4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "alcance": "Aportaciones originales del proyecto",
+    "datos_institucionales": {
+        "SNIIV": {
+            "condicion": "Reutilizacion con atribucion",
+            "url": "https://sniiv.sedatu.gob.mx/Reporte/Datos_abiertos",
+        },
+        "SHF": {
+            "condicion": "Marco federal de datos abiertos con atribucion",
+            "url": "https://sidof.segob.gob.mx/notas/docFuente/5767742",
+            "licencia_individual_identificada": False,
+        },
+    },
+    "documentacion": "LICENSE.md",
+}
+
+
 def principal():
     SALIDA.mkdir(parents=True, exist_ok=True)
 
@@ -38,7 +57,8 @@ def principal():
         "version": "1.0.0-e3",
         "generado_utc": datetime.now(UTC).isoformat(),
         "region": "Colima, Mexico",
-        "estado": "Preparado localmente; publicacion pendiente",
+        "estado": "Version candidata E3 para publicacion en GitHub",
+        "licencia": LICENCIA,
         "datasets": [],
     }
 
@@ -64,15 +84,11 @@ def principal():
         if not df["id_registro_oro"].is_unique:
             raise ValueError(f"Identificadores duplicados: {nombre}")
 
-        estructurales = pd.DataFrame(
-            False, index=df.index, columns=df.columns
-        )
+        estructurales = pd.DataFrame(False, index=df.index, columns=df.columns)
 
         if nombre == "indice_shf_colima":
             estructurales["Global"] = True
-            estructurales["Municipio"] = (
-                df["nivel_geografico"].eq("estatal")
-            )
+            estructurales["Municipio"] = df["nivel_geografico"].eq("estatal")
 
         inesperados = df.isna() & ~estructurales
 
@@ -82,44 +98,42 @@ def principal():
         celdas = df.size
         nulos = int(df.isna().sum().sum())
 
-        nulos_estructurales = int(
-            (df.isna() & estructurales).sum().sum()
-        )
+        nulos_estructurales = int((df.isna() & estructurales).sum().sum())
 
         aplicables = celdas - nulos_estructurales
 
-        metadatos["datasets"].append({
-            "nombre": nombre,
-            "fuente": config["fuente"],
-            "filas": len(df),
-            "columnas": len(df.columns),
-            "duplicados": int(df.duplicated().sum()),
-            "nulos": nulos,
-            "nulos_estructurales": nulos_estructurales,
-            "completitud_bruta_pct": round(
-                100 * (celdas - nulos) / celdas, 4
-            ),
-            "completitud_aplicable_pct": round(
-                100 * (celdas - nulos) / aplicables, 4
-            ),
-            "clave": config["claves"],
-            "sha256_origen": hashlib.sha256(
-                origen.read_bytes()
-            ).hexdigest(),
-        })
+        metadatos["datasets"].append(
+            {
+                "nombre": nombre,
+                "fuente": config["fuente"],
+                "filas": len(df),
+                "columnas": len(df.columns),
+                "duplicados": int(df.duplicated().sum()),
+                "nulos": nulos,
+                "nulos_estructurales": nulos_estructurales,
+                "completitud_bruta_pct": round(100 * (celdas - nulos) / celdas, 4),
+                "completitud_aplicable_pct": round(
+                    100 * (celdas - nulos) / aplicables, 4
+                ),
+                "clave": config["claves"],
+                "sha256_origen": hashlib.sha256(origen.read_bytes()).hexdigest(),
+            }
+        )
 
         for columna in df.columns:
-            diccionario.append({
-                "dataset": nombre,
-                "campo": columna,
-                "tipo": str(df[columna].dtype),
-                "nulos": int(df[columna].isna().sum()),
-                "valores_unicos": int(df[columna].nunique()),
-                "permite_nulo_estructural": (
-                    nombre == "indice_shf_colima"
-                    and columna in ["Global", "Municipio"]
-                ),
-            })
+            diccionario.append(
+                {
+                    "dataset": nombre,
+                    "campo": columna,
+                    "tipo": str(df[columna].dtype),
+                    "nulos": int(df[columna].isna().sum()),
+                    "valores_unicos": int(df[columna].nunique()),
+                    "permite_nulo_estructural": (
+                        nombre == "indice_shf_colima"
+                        and columna in ["Global", "Municipio"]
+                    ),
+                }
+            )
 
         tablas[nombre] = df
 
@@ -160,9 +174,7 @@ def principal():
         encoding="utf-8",
     )
 
-    print("\nTOTAL DE FILAS:", sum(
-        len(df) for df in tablas.values()
-    ))
+    print("\nTOTAL DE FILAS:", sum(len(df) for df in tablas.values()))
 
     print("Campos documentados:", len(diccionario))
     print("Paquete preparado correctamente.")

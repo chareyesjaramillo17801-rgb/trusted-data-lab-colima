@@ -70,3 +70,39 @@ realizadas por la desarrolladora.
 No se acredita disponibilidad del 95%, validacion
 por un tercero independiente ni otorgamiento del
 Sello TDL.
+
+## Validacion local de la candidata complementaria
+
+Fecha: 2026-11-29 UTC.
+
+Se conserva la evidencia remota del commit anterior.
+La candidata complementaria fue verificada mediante
+Docker Linux con Python 3.11.18.
+
+Arbol Git evaluado:
+
+`09033d6220936d2c64f13f537c85063dcce696c9`
+
+| Comprobacion | Resultado |
+|---|---|
+| Pruebas | 55 aprobadas, 0 fallidas |
+| Cobertura | 68.09% |
+| Reproduccion exacta | 772 registros |
+| Completitud Oro bruta | 99.3781% |
+| Completitud Oro aplicable | 100% |
+| Integridad de publicacion | 10 de 10 archivos |
+| Geometrias validas | 10 de 10 |
+| Codigo de salida Docker | 0 |
+| Secretos detectados | 0 |
+
+Registro de ejecucion:
+
+[Verificacion Linux candidata](../../../resultados/calidad_e3/verificacion_linux_candidata_e3.log)
+
+SHA-256 del registro:
+
+`0bf92ed3375fe509a5d6b23ee3875e4bbcaae4f2b6c6108ed9f64981edb0f955`
+
+La candidata aun no cuenta con una nueva ejecucion
+remota. Las actualizaciones documentales posteriores
+deben conservar los archivos tecnicos evaluados.

@@ -77,6 +77,14 @@ analizado. Esto no implica ausencia de actividad habitacional.
 El trimestre 2026-T3 es parcial porque la información mensual
 disponible llega hasta agosto de 2026.
 
+La evaluacion complementaria identifico 191 de 383 observaciones trimestrales
+con menos de tres meses observados (49.87%). Las 192 restantes presentan
+registros en los tres meses del trimestre.
+
+Esto mide presencia mensual, no garantiza cobertura exhaustiva del mercado.
+
+Consultar [cobertura trimestral](../../resultados/calidad_e3/cobertura_trimestral_sniiv.csv).
+
 ### 2.2 Índice SHF Colima
 
 - Archivo: indice_shf_colima.
@@ -249,8 +257,11 @@ una mejora estadísticamente significativa.
 Se aprobaron 15 escenarios sintéticos individuales y
 12 pruebas adicionales de robustez con lotes mixtos.
 
-El conjunto completo de pruebas automatizadas obtuvo
-24 resultados aprobados.
+En una etapa inicial de optimizacion se aprobaron 24 pruebas automatizadas.
+
+La validacion integral posterior obtuvo 55 pruebas aprobadas y una cobertura
+de 68.07% sobre pipeline y extractores. La verificacion final de E3
+actualizara estos indicadores.
 
 Se comprobó equivalencia exacta de siete productos Parquet
 respecto de la referencia original.
@@ -303,6 +314,10 @@ de reutilización y atribución.
 
 No se identificó una licencia individual explícita del Excel SHF.
 
+Los metadatos JSON incluyen el alcance de CC BY 4.0, las condiciones
+institucionales y los enlaces de atribucion. La licencia de las
+aportaciones originales no sustituye los derechos de terceros.
+
 Consultar:
 
 - [Licencia y atribución](../../data/publicacion/e3/LICENSE.md)
@@ -331,32 +346,60 @@ el sistema de Issues del repositorio.
 
 ## 9. Reproducibilidad
 
-Instalar las dependencias:
+### Reproduccion exacta de la version E3
+
+Instalar las dependencias desde la raiz del repositorio:
 
     python -m pip install -r requirements-e3.txt
 
-Generar las capas Plata y Oro:
+Ejecutar:
+
+    python -m pipeline.reproducir_e3
+
+Este procedimiento utiliza las dos fuentes Bronce fijas,
+comprueba sus hashes SHA256 y ejecuta el pipeline
+en un directorio temporal.
+
+Se comparan exactamente los tres productos Parquet
+reproducidos con los productos publicados.
+
+La validacion previa desde un clon limpio, realizada
+por el responsable del proyecto, reprodujo las 772
+observaciones sin modificar los archivos originales.
+
+Consultar [validacion remota](calidad/VALIDACION_REMOTA.md).
+
+La reproduccion por un tercero independiente
+permanece pendiente.
+
+### Generacion de una nueva version
+
+El pipeline general selecciona las capturas disponibles.
+Su ejecucion puede producir resultados diferentes
+si se incorporan nuevas fuentes.
+
+Para una nueva version controlada:
 
     python -m pipeline.ejecutar
-
-Generar el paquete de publicación:
-
     python -m pipeline.publicacion_e3
-
-Completar el diccionario:
-
     python -m pipeline.diccionario_e3
+    python -m pipeline.verificar_publicacion_e3
 
-Ejecutar las pruebas:
+Estos comandos pueden modificar productos generados.
+No deben ejecutarse sobre la version fija publicada
+sin respaldo y control de version.
+
+### Pruebas automatizadas
 
     python -m pytest -q
 
-La reproducción exacta requiere utilizar los mismos archivos Bronce
-identificados en este documento.
+### Integridad
 
-El pipeline general selecciona la captura más reciente disponible.
-Por ello, una ejecución con nuevas capturas puede producir
-resultados diferentes de la versión E3.
+El paquete incluye un manifiesto SHA256 de diez archivos.
+
+La comprobacion independiente debe comparar las huellas
+de los archivos contra el manifiesto existente antes
+de regenerarlo.
 
 ## 10. Referencias
 

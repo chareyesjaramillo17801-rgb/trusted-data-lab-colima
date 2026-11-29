@@ -52,3 +52,27 @@ La ejecución verde de E1 confirma una ejecución de CI, pero **no basta para ca
 El producto E1 incluye procesamiento y análisis reproducible, pero **no se ha confirmado un tablero desplegado**. Las bandas de pronóstico requieren calibración y el modelo Holt de Villa de Álvarez necesita revisión residual. Quedan por verificar el historial de capturas, evidencia de escaneo de secretos, SQA/PSP y la correspondencia final con la rúbrica del profesor.
 
 **Estado:** documentación de resultados comprobados; **no equivale a declarar todos los requisitos de E1 terminados**. Crear el tag `e1` solamente después de la revisión final y de decidir explícitamente cómo documentar los requisitos pendientes.
+
+## Actualizacion de seguimiento E3
+
+Fecha de revision: 28 de noviembre de 2026.
+
+Los pendientes descritos anteriormente corresponden
+al corte historico de preparacion de E1.
+
+La documentacion posterior acredita:
+
+- Escaneo del historial mediante Gitleaks.
+- Respaldo de Bronce y comprobacion de restauracion.
+- Despliegue posterior del dashboard.
+- Ampliacion de pruebas automatizadas y controles de calidad.
+- Consolidacion retrospectiva de registros PSP durante E3.
+
+Consultar [Seguridad y confiabilidad](E1/SEGURIDAD_Y_CONFIABILIDAD.md).
+
+Estas evidencias posteriores no modifican los resultados
+historicos ni acreditan retroactivamente todos los
+requisitos de E1.
+
+No se declara completado un plan SQA IEEE 730 formal
+ni una bitacora PSP historica completamente cronometrada.
