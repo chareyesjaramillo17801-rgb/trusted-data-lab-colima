@@ -52,8 +52,8 @@ las ramas ni todos los escenarios posibles.
 El alcance de esta medicion historica es el paquete pipeline.
 No incluye dashboard ni extractores.
 
-La reproduccion desde un clon independiente
-continua pendiente.
+En esta etapa historica, la reproduccion desde
+un clon limpio estaba pendiente.
 
 ## Evidencias
 
@@ -109,8 +109,8 @@ Limitaciones:
 La cobertura corresponde a sentencias y no
 garantiza la ausencia de defectos.
 
-La ejecucion en GitHub Actions y la reproduccion
-desde un clon independiente siguen pendientes.
+En esta etapa historica, CI remoto y reproduccion
+desde clon limpio estaban pendientes.
 
 ## Verificacion posterior a las correcciones de Ruff
 
@@ -134,7 +134,7 @@ localmente.
 Esta medicion sustituye a la cifra anterior
 de 68.78% como resultado vigente.
 
-Pendiente: ejecucion remota en GitHub Actions.
+En esta etapa historica, CI remoto estaba pendiente.
 
 ## Medicion integral de cierre local E3
 
@@ -181,4 +181,27 @@ Evidencias:
 - [DEF-E3-003](DEF-E3-003.md)
 - [Registro Linux](../../../resultados/calidad_e3/verificacion_linux_e3.log)
 
-La confirmacion remota de la correccion sigue pendiente.
+La confirmacion remota de la correccion fue aprobada.
+
+## Confirmacion de la puerta de calidad remota
+
+Fecha: 28 de noviembre de 2026.
+
+- Workflow: E1 E2 y E3 calidad #19.
+- Commit: `8f2d3bf8f8c586d36e00654f5dfd6ae6caa8deee`.
+- Resultado: aprobado.
+- Duracion total del workflow: 73 segundos.
+- Umbral configurado de cobertura: 60%.
+- Cobertura local verificada: 68.07%.
+- Pruebas locales aprobadas: 55.
+
+La ejecucion exitosa confirma la aprobacion de la
+puerta de calidad configurada en GitHub Actions.
+
+El porcentaje exacto de cobertura remota no se
+consigna sin consultar el reporte correspondiente.
+
+La reproduccion desde un clon limpio de GitHub
+tambien fue aprobada con 772 registros exactos.
+
+Evidencia: [GitHub Actions](https://github.com/chareyesjaramillo17801-rgb/trusted-data-lab-colima/actions).

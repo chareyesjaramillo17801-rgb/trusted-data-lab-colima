@@ -8,7 +8,7 @@
 - **Modalidad:** individual.
 - **Version:** 1.0.0-e3.
 - **Fecha de preparacion:** 28 de noviembre de 2026.
-- **Estado:** candidato de entrega, pendiente de publicacion.
+- **Estado:** publicado y validado; pendiente de etiquetado e3.
 
 **Repositorio:**
 https://github.com/chareyesjaramillo17801-rgb/trusted-data-lab-colima
@@ -16,9 +16,9 @@ https://github.com/chareyesjaramillo17801-rgb/trusted-data-lab-colima
 **Dashboard:**
 https://trusted-data-lab-colima-8dbknfsg2lhzub8uvrrhqo.streamlit.app
 
-La version E3 del dashboard fue probada localmente.
-Su despliegue actualizado debe verificarse despues
-de la publicacion.
+La version E3 del dashboard fue probada localmente
+y en Streamlit. Las ocho pruebas funcionales
+del servicio publicado fueron aprobadas.
 
 ## 1. Ingenieria de Datos
 
@@ -157,9 +157,10 @@ Para iniciar el dashboard:
 
 - Reproduccion local exacta: 772 registros.
 - Integridad del paquete: 10 archivos verificados.
-- Publicacion inicial realizada; correccion final pendiente.
-- GitHub Actions: fallo inicial documentado; nueva ejecucion pendiente.
-- Clon independiente: pendiente.
+- Publicacion y correccion final realizadas.
+- GitHub Actions: calidad #19 y seguridad #2 aprobados.
+- Clon limpio desde GitHub: reproduccion exacta aprobada.
+- Reproduccion por un tercero independiente: pendiente.
 - Tag e3: pendiente.
 - Sello TDL: solicitud preparada, no otorgado.
 
@@ -189,5 +190,31 @@ Evidencias:
 - [Verificacion Linux](../../resultados/calidad_e3/verificacion_linux_e3.log)
 - [Seguridad final](calidad/SEGURIDAD_E3.md)
 
-La correccion sigue pendiente de publicacion y
-confirmacion mediante GitHub Actions.
+La correccion fue publicada y confirmada
+mediante GitHub Actions.
+
+## Evidencia de validacion remota
+
+Fecha: 28 de noviembre de 2026.
+
+Commit tecnico verificado: `8f2d3bf8f8c586d36e00654f5dfd6ae6caa8deee`.
+
+| Comprobacion | Resultado |
+|---|---|
+| GitHub Actions calidad #19 | Aprobada, 73 segundos |
+| GitHub Actions seguridad #2 | Aprobada, 9 segundos |
+| Reproduccion desde clon limpio | 772 registros exactos |
+| Dashboard publicado | 8 de 8 pruebas aprobadas |
+| Integridad posterior al rebase | Correccion conservada |
+
+La reproduccion se ejecuto a las 21:40:28 UTC.
+Las dos fuentes Bronce conservaron sus huellas originales.
+
+La validacion del dashboard y del clon limpio fue
+realizada por la desarrolladora, no por un tercero.
+
+- [GitHub Actions](https://github.com/chareyesjaramillo17801-rgb/trusted-data-lab-colima/actions)
+- [Commit tecnico](https://github.com/chareyesjaramillo17801-rgb/trusted-data-lab-colima/commit/8f2d3bf8f8c586d36e00654f5dfd6ae6caa8deee)
+- [Evidencia de cierre remoto](calidad/VALIDACION_REMOTA.md)
+
+La disponibilidad del 95% permanece sin acreditarse.

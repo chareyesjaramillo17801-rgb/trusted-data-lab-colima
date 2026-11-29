@@ -24,7 +24,7 @@ Evidencias:
 Se incorporo .github/workflows/seguridad.yml
 para escanear el historial mediante GitHub Actions.
 
-El resultado de la ejecucion remota requiere confirmacion.
+El workflow remoto de seguridad #2 fue aprobado.
 
 ## Configuracion segura
 
@@ -37,8 +37,8 @@ Un escaneo sin hallazgos no garantiza la
 ausencia absoluta de secretos.
 
 La restauracion de respaldo de E1 es evidencia
-historica. Falta verificar la recuperacion E3
-desde un clon independiente.
+historica. La reproduccion E3 desde un clon limpio fue aprobada.
+Falta la recuperacion por un tercero independiente.
 
 La proteccion obligatoria de ramas y la
 verificacion criptografica del instalador
@@ -62,4 +62,20 @@ Evidencias:
 - [Copia candidata](../../../resultados/calidad_e3/gitleaks_candidato_final.json)
 
 Los resultados corresponden a verificaciones locales.
-La ejecucion remota de seguridad requiere confirmacion.
+La ejecucion remota de seguridad fue aprobada.
+
+## Validacion remota
+
+- Workflow: Seguridad - Gitleaks #2.
+- Resultado: exitoso.
+- Duracion: 9 segundos.
+- Commit: `8f2d3bf8f8c586d36e00654f5dfd6ae6caa8deee`.
+- Evidencia: [GitHub Actions](https://github.com/chareyesjaramillo17801-rgb/trusted-data-lab-colima/actions).
+
+El escaneo adicional de los 353 archivos de la
+seleccion definitiva analizo aproximadamente 16.31 MB
+sin detectar secretos y concluyo con codigo 0.
+
+La reproduccion desde un clon limpio fue aprobada.
+Esto no sustituye una restauracion de respaldo
+realizada por un tercero independiente.

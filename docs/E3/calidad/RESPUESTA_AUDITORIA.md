@@ -63,23 +63,23 @@ Corte: 28 de noviembre de 2026.
 |---|---|---|---|
 | IN-01 | Medicion actualizada de ejecuciones programadas | DIAGNOSTICO_CAPTURA.md | Abierto: tasa de exito 92.86% en ventana evaluada |
 | IN-02 | Identificacion de meses observados y cobertura parcial | resultados/calidad_e3/cobertura_trimestral_sniiv.csv | Atendido localmente; persisten ausencias de la fuente |
-| IN-03 | Hash canonico, deduplicacion consecutiva y regresion A-B-A | extractores/registro_sniiv.py y tests/test_extractor_e3.py | Corregido localmente; pendiente CI |
+| IN-03 | Hash canonico, deduplicacion consecutiva y regresion A-B-A | extractores/registro_sniiv.py y tests/test_extractor_e3.py | Correccion verificada en CI; seguimiento operativo |
 | IN-04 | Reintentos HTTP, validacion previa y concurrencia | extractores/ y captura.yml | Parcialmente atendido |
-| IN-05 | Ampliacion de pruebas, cobertura superior al 60% y reproduccion exacta | COBERTURA.md y pipeline/reproducir_e3.py | Pendiente verificacion remota |
+| IN-05 | Ampliacion de pruebas, cobertura superior al 60% y reproduccion exacta | COBERTURA.md y pipeline/reproducir_e3.py | Pruebas, cobertura y reproduccion verificadas |
 | IN-06 | Actualizacion documental de E2 y conciliacion de resultados | docs/E2/ENTREGA.md y docs/relatoria-E2.md | Parcialmente atendido |
 | IN-07 | Diccionario ampliado de siete productos y 113 campos | resultados/calidad_e3/diccionario_oro_ampliado.csv | Atendido localmente |
 | IN-08 | Reconstruccion retrospectiva de tiempos y defectos PSP | RETROSPECTIVA_PSP.md y calidad/psp-*.csv | Parcialmente atendido |
-| IN-09 | Escaneo Gitleaks, workflow de seguridad y restauracion de protecciones Streamlit | SEGURIDAD_E3.md | Pendiente CI y recuperacion independiente |
+| IN-09 | Escaneo Gitleaks, workflow de seguridad y restauracion de protecciones Streamlit | SEGURIDAD_E3.md | CI aprobado; recuperacion por tercero pendiente |
 
 ## Verificacion adicional del 28 de noviembre
 
 - IN-05: 55 pruebas aprobadas en Windows y Docker Linux,
   cobertura de 68.07% y reproduccion exacta de 772 registros.
-  Confirmacion remota pendiente.
+  CI remoto aprobado y clon limpio reproducido.
 - IN-08: siete defectos documentados. El tiempo de correccion
   individual y el review yield formal siguen sin acreditarse.
 - IN-09: Gitleaks no detecto secretos en 86 commits ni en
-  la copia candidata. CI y recuperacion independiente pendientes.
+  la copia candidata. CI aprobado; recuperacion por tercero pendiente.
 
 El defecto DEF-E3-003 corresponde a E3 y no modifica
 el conteo original de hallazgos de la auditoria recibida.
@@ -96,3 +96,23 @@ hallazgos cuya comprobacion remota sigue pendiente.
 
 La tasa de ejecuciones exitosas no equivale
 directamente a disponibilidad medida en tiempo.
+
+## Dictamen actualizado de seguimiento
+
+| ID | Estado al cierre E3 |
+|---|---|
+| IN-01 | Abierto: disponibilidad del 95% no acreditada |
+| IN-02 | Parcial: cobertura temporal documentada; ausencias de origen |
+| IN-03 | Correccion implementada y CI aprobado; seguimiento operativo |
+| IN-04 | Parcial: reintentos y validaciones implementados |
+| IN-05 | Acciones principales verificadas mediante CI y clon limpio |
+| IN-06 | Parcial: conciliacion documental realizada |
+| IN-07 | Diccionario ampliado y comprobado |
+| IN-08 | Parcial: tiempos retrospectivos y review yield no acreditado |
+| IN-09 | Parcial: Gitleaks remoto aprobado; recuperacion por tercero pendiente |
+
+Los nueve hallazgos cuentan con seguimiento.
+No existen hallazgos criticos abiertos de la auditoria recibida.
+
+No se declara el cierre total de la auditoria.
+La evidencia remota se registra en VALIDACION_REMOTA.md.

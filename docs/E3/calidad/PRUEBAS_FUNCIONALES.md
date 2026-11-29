@@ -1,4 +1,4 @@
-﻿# Validacion funcional del tablero E3
+# Validacion funcional del tablero E3
 
 Fecha: 28 de noviembre de 2026.
 
@@ -41,3 +41,29 @@ ni disponibilidad del servicio desplegado en produccion.
 
 La validacion automatizada y la cobertura de codigo
 se documentan por separado.
+
+## Validacion del dashboard publicado
+
+Fecha: 28 de noviembre de 2026.
+
+Entorno: Streamlit Community Cloud.
+
+| ID | Funcionalidad | Resultado |
+|---|---|---|
+| PF-REM-01 | Seccion E3 visible | APROBADA |
+| PF-REM-02 | Mapa interactivo de componentes principales | APROBADA |
+| PF-REM-03 | Filtros de municipio, anio y trimestre | APROBADA |
+| PF-REM-04 | Grafica factorial interactiva | APROBADA |
+| PF-REM-05 | Seis graficas del analisis multivariado | APROBADA |
+| PF-REM-06 | Resultados de MANOVA | APROBADA |
+| PF-REM-07 | Descarga de datasets | APROBADA |
+| PF-REM-08 | Secciones anteriores E1 y E2 | APROBADA |
+
+Resultado: 8 de 8 pruebas aprobadas.
+
+Las pruebas fueron realizadas y reportadas por la
+desarrolladora. No constituyen una medicion de
+disponibilidad continua ni una auditoria independiente.
+
+Dashboard:
+https://trusted-data-lab-colima-8dbknfsg2lhzub8uvrrhqo.streamlit.app

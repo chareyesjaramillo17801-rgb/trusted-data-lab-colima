@@ -16,11 +16,11 @@ proyecto TRUSTED DATA LAB.
 | Criterio | Umbral | Evidencia disponible | Estado |
 |---|---|---|---|
 | Disponibilidad | 95% | 92.86% de ejecuciones programadas exitosas en la ventana evaluada | No acreditado |
-| Completitud Oro | 95% | 100% de campos aplicables en los tres datasets publicados localmente | Evidencia local |
-| Cobertura de pruebas | 60% | 68.07% en Windows y Docker Linux con 55 pruebas aprobadas | Evidencia local |
-| Secretos expuestos | 0 | Gitleaks 8.30.1: cero detecciones en 86 commits y copia candidata | Evidencia local |
+| Completitud Oro | 95% | 100% de campos aplicables en los tres datasets publicados | Evidencia disponible |
+| Cobertura de pruebas | 60% | 68.07% local; puerta de cobertura CI #19 aprobada | Cumple el umbral |
+| Secretos expuestos | 0 | Cero detecciones locales y workflow Gitleaks #2 aprobado | Evidencia local y remota |
 | Hallazgos criticos abiertos | 0 | Auditoria cruzada recibida sin hallazgos criticos | Acreditado para la auditoria recibida |
-| Reproducibilidad | Clon independiente | Reproduccion exacta de 772 registros en Windows y Docker Linux | Pendiente clon independiente |
+| Reproducibilidad | Clon independiente | 772 registros exactos desde clon limpio de GitHub | Pendiente tercero independiente |
 
 ## Evidencias
 
@@ -34,10 +34,9 @@ proyecto TRUSTED DATA LAB.
 
 ## Acciones pendientes
 
-- Verificar los workflows en GitHub Actions.
-- Comprobar la reproduccion desde un clon limpio.
-- Confirmar la cobertura mediante CI remoto.
 - Continuar el seguimiento de disponibilidad.
+- Solicitar reproduccion por un tercero independiente.
+- Someter las evidencias a evaluacion docente.
 
 ## Declaracion
 

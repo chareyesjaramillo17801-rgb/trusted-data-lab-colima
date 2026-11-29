@@ -88,9 +88,9 @@ detecto secretos. Se elaboraron autoevaluaciones
 MoProSoft y CMMI, una retrospectiva PSP y una
 solicitud de evaluacion del Sello TDL.
 
-El defecto DEF-E3-003 de integridad Bronce fue corregido
-y verificado en Docker Linux. La confirmacion remota
-de la correccion permanece pendiente.
+DEF-E3-003: Git altero los saltos de linea de Bronce.
+Se preservaron los bytes originales mediante atributos Git.
+La correccion fue verificada en Linux y GitHub Actions.
 
 ## 6. Donde se encuentran las evidencias?
 
@@ -103,6 +103,7 @@ de la correccion permanece pendiente.
 - [Auditoria](E3/calidad/RESPUESTA_AUDITORIA.md)
 - [Retrospectiva PSP](E3/calidad/RETROSPECTIVA_PSP.md)
 - [Solicitud del Sello TDL](E3/calidad/SOLICITUD_SELLO_TDL.md)
+- [Validacion remota](E3/calidad/VALIDACION_REMOTA.md)
 
 ## Declaracion de uso de inteligencia artificial
 
@@ -115,7 +116,8 @@ resultados locales fueron realizadas por el estudiante.
 
 ## Limitaciones pendientes
 
-La disponibilidad requerida para el Sello TDL no se
-encuentra acreditada. La verificacion remota de CI
-y la reproduccion desde un clon independiente siguen
-pendientes al momento de redactar esta relatoria.
+La disponibilidad del 95% no se encuentra acreditada.
+CI de calidad y seguridad fueron aprobados. El clon limpio
+reprodujo 772 registros y el dashboard publicado aprobo
+ocho pruebas manuales. Falta la reproduccion por un tercero.
+Los tiempos PSP corresponden a un corte retrospectivo.

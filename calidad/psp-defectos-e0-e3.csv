@@ -5,4 +5,4 @@ DEF-E1-001,E1,2026-11-13,Configuracion,Auditoria de dependencias,Restriccion de 
 DEF-E1-002,E1,2026-11-13,Desarrollo,Analisis estatico,Observaciones de Ruff,Menor,Corregido,,docs/relatoria-E1.md
 DEF-E3-001,E3,2026-11-27,Optimizacion,Pruebas de robustez,Alteracion de tipos numericos en lotes mixtos,Mayor propuesta,Corregido y verificado,,docs/E3/DEF-E3-001.md
 DEF-E3-002,E3,2026-11-28,Desarrollo previo,Analisis estatico,Incumplimientos de estilo en extractores historicos,Menor,Corregido y verificado,,docs/E3/calidad/COBERTURA.md
-DEF-E3-003,E3,2026-11-28,Configuracion,Integracion continua,Normalizacion de saltos de linea altero SHA256 de fuente Bronce,Mayor,Corregido localmente; CI remoto pendiente,,docs/E3/calidad/DEF-E3-003.md
+DEF-E3-003,E3,2026-11-28,Configuracion,Integracion continua,Normalizacion de saltos de linea altero SHA256 de fuente Bronce,Mayor,Cerrado: verificado local y remotamente,,docs/E3/calidad/DEF-E3-003.md
