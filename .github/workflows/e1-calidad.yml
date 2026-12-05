@@ -24,7 +24,7 @@ jobs:
 
       - name: Instalar dependencias
         run: |
-          python -m pip install -r requirements-e3.txt pip-audit
+          python -m pip install -r requirements-e3.txt -r api/requirements-test.txt pip-audit
 
       - name: Linter Ruff
         run: python -m ruff check pipeline extractores tests

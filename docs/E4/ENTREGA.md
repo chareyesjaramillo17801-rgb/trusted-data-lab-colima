@@ -1,13 +1,14 @@
 # Entrega E4 · TDL Habitat, Observatorio Inmobiliario de Colima
 
-**Integrante:** Christian Aylen Reyes Jaramillo · **Modalidad:** individual · **Carrera:** Ingeniería en Sistemas Computacionales · **Institución:** Tecnológico Nacional de México, Campus Colima  
-**Fecha:** 4 de diciembre de 2026 · **Etiqueta prevista:** `e4`, pendiente de autorización y publicación · **Registro oficial:** una vez en el formulario del Proyecto Integrador antes de las 23:59 h de Colima, con el enlace a la etiqueta verificada  
-**Tablero de respaldo:** [Streamlit histórico](https://trusted-data-lab-colima-8dbknfsg2lhzub8uvrrhqo.streamlit.app/~/+/). El respaldo corresponde a la versión histórica. La interfaz React se verifica localmente con la [guía de arranque](../../frontend/README.md).
+**Integrante:** Christian Aylen Reyes Jaramillo · **Modalidad:** individual · **Carrera:** Ingeniería en Sistemas Computacionales · **Institución:** Tecnológico Nacional de México, Campus Colima
+**Fecha:** 4 de diciembre de 2026 · **Etiqueta de entrega:** `e4` · **Registro oficial:** una vez en el formulario del Proyecto Integrador antes de las 23:59 h de Colima, con el enlace a la etiqueta verificada
+**Observatorio público:** [TDL Habitat en Render](https://trusted-data-lab-colima.onrender.com/).
+**Tablero de respaldo:** [Streamlit histórico](https://trusted-data-lab-colima-8dbknfsg2lhzub8uvrrhqo.streamlit.app/~/+/). El respaldo corresponde a la versión histórica. Para reproducir la interfaz React localmente, consulta la [guía de arranque](../../frontend/README.md).
 
 ## Resumen en tres líneas
 
-TDL Habitat conecta registros SNIIV, índice SHF y límites INEGI para priorizar estudios de vivienda en Colima.  
-El corte E3 se reproduce en 772 filas y el corte operativo se regenera con el pipeline histórico.  
+TDL Habitat conecta registros SNIIV, índice SHF y límites INEGI para priorizar estudios de vivienda en Colima.
+El corte E3 se reproduce en 772 filas y el corte operativo se regenera con el pipeline histórico.
 La extensión conserva la trazabilidad y presenta los hallazgos con su cobertura, supuestos y límites.
 
 ## Ingeniería de Datos
@@ -55,4 +56,4 @@ En el entorno Python 3.11 de un clon, instalar las dependencias con `python -m p
 
 ## Alojamiento conjunto de React y FastAPI
 
-El [Dockerfile](../../Dockerfile) compila React y regenera Plata, Oro y pronósticos a partir del Bronce versionado en cada compilación. Una aplicación sirve el portal y el API en el mismo origen. En Render, conectar el repositorio de GitHub y crear un Web Service **Free**, rama `main`, entorno **Docker**, directorio raíz vacío y health check `/healthz`. Activar **On Commit**. Al entrar en `main` una captura automática nueva, el siguiente build vuelve a generar los productos; el servicio conserva los productos de su imagen al reiniciar. El despliegue React público queda pendiente hasta verificar la URL HTTPS asignada. 
+El [Dockerfile](../../Dockerfile) compila React y regenera Plata, Oro y pronósticos a partir del Bronce versionado en cada compilación. Una aplicación sirve el portal y el API en el mismo origen. En Render, conectar el repositorio de GitHub y crear un Web Service **Free**, rama `main`, entorno **Docker**, directorio raíz vacío y health check `/healthz`. Activar **On Commit**. Al entrar en `main` una captura automática nueva, el siguiente build vuelve a generar los productos; el servicio conserva los productos de su imagen al reiniciar. El [despliegue público en Render](https://trusted-data-lab-colima.onrender.com/) se verificó por HTTPS sin iniciar sesión; se comprobaron el Centro Técnico y los cortes histórico y operativo.
