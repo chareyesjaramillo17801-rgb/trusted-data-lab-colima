@@ -1,0 +1,13 @@
+{
+  "source": "SNIIV Registro de Vivienda",
+  "url": "https://sniiv.sedatu.gob.mx/api/CuboAPI/GetRegistro/2010,2026/06/000/anio,mes,estado,municipio,segmento",
+  "captured_at_utc": "20261209T000520674625Z",
+  "http_status": 200,
+  "content_type": "application/json; charset=utf-8",
+  "records": 2148,
+  "estado_captura": "sin_cambios",
+  "archivo_datos": "registro_20261203T155154946825Z.json",
+  "sha256_archivo": "87e1e23dd382605ece266461a9fd3bd843a9e48c93448f327f4260b782dd4438",
+  "sha256_canonico": "6389fd945155b1d3e9183c363f1187cd6ca20af1df31adffd0716e63aea2ceb2",
+  "validacion": "aprobada"
+}
