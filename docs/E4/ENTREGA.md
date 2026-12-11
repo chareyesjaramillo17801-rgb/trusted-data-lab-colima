@@ -44,7 +44,7 @@ Se respetaron los estados de los hallazgos E3 escritos en la [respuesta de audit
 
 ## Uso de IA generativa
 
-Se utilizó ChatGPT/Codex para apoyar la revisión, redacción, maquetación y automatización de verificaciones. El video de portafolio usa narración sintética de Windows en español de México y capturas del observatorio verificadas. Toda cifra se cotejó con productos y verificaciones existentes. Los supuestos del piloto económico se presentan como estimaciones. La evidencia del ensayo se distingue de la presentación ante jurado.
+Se utilizó ChatGPT/Codex para apoyar la revisión, redacción, maquetación y automatización de verificaciones. El video de portafolio incluye la voz de Christian Aylen Reyes Jaramillo y grabaciones del observatorio. ChatGPT/Codex apoyó la sincronización y la edición. Toda cifra se cotejó con productos y verificaciones existentes. Los supuestos del piloto económico se presentan como estimaciones. La evidencia del ensayo se distingue de la presentación ante jurado.
 
 ## Laboratorio estadístico reproducible
 

@@ -1,22 +1,13 @@
-# Video de portafolio · Guion de dos minutos
+# Video de portafolio · Guion y pantallas
 
-| Tiempo | Imagen | Locución |
+El [video de portafolio](video-portafolio.mp4) dura 2:15.30. La narración es de Christian Aylen Reyes Jaramillo. El montaje usa grabaciones del observatorio y un fragmento identificado del ensayo real del 4 de diciembre de 2026.
+
+| Tiempo | Pantalla | Narración de referencia |
 |---|---|---|
-| 0:00–0:20 | Resumen del portal | «TDL Habitat es un observatorio inmobiliario de Colima. Reúne información pública para decidir en qué municipios y segmentos conviene profundizar un estudio.» |
-| 0:20–0:45 | Mapa y comparador | «En el corte histórico E3, Villa de Álvarez, Manzanillo y Colima reúnen el 87.6% de las viviendas registradas. También comparamos la trayectoria del índice SHF, expresado en puntos.» |
-| 0:45–1:10 | Centro Técnico y análisis multivariado | «En la muestra de E3, el segmento medio tiene una participación promedio mayor en Manzanillo que en Villa de Álvarez. El mapa factorial ayuda a explorar perfiles, con límites de cobertura y dependencia temporal.» |
-| 1:10–1:38 | Monitor con evidencia del ensayo | «En el ensayo, SNIIV devolvió 2,148 registros con el mismo contenido. El sistema registró la consulta, reutilizó el archivo, validó el lote y actualizó el procesamiento mientras el periodo observado permanecía igual.» |
-| 1:38–2:00 | Calidad, descargas y cierre | «El corte E3 reprodujo sus 772 filas y la suite histórica pasó 55 pruebas. El observatorio sirve para priorizar estudios. Las decisiones de inversión se validan después con comparables locales.» |
+| 0:00–0:22 | Resumen ejecutivo | Presentación de TDL Habitat y la pregunta sobre dónde empezar un estudio de vivienda. Fuentes: SNIIV, SHF e INEGI. |
+| 0:22–0:44 | Explorador de zonas y comparador | Villa de Álvarez, Manzanillo y Colima concentran el 87.6% de las viviendas registradas en el corte histórico. La cifra orienta la búsqueda de comparables y el trabajo de campo. |
+| 0:44–1:13 | Panorama del mercado | El índice estatal SHF pasó de 200.89 a 215.22 puntos del 2.º trimestre de 2025 al de 2026, un aumento aproximado del 7%. Para estimar precios en pesos se requieren comparables locales. |
+| 1:13–1:45 | Centro Técnico, Monitor del pipeline y fragmento del ensayo | El monitor distingue consulta, captura y procesamiento. Durante el ensayo, SNIIV devolvió 2,148 registros sin cambios. El sistema reutilizó el archivo, validó el lote y actualizó la fecha de procesamiento. El periodo observado permaneció igual. |
+| 1:45–2:15 | Centro de calidad, descargas y cierre | Se reprodujeron las 772 filas de E3 y aprobaron las 55 pruebas históricas. El portal ofrece las fuentes, descargas y límites para interpretar los hallazgos. |
 
-Capturar el portal real con datos preparados. Identificar las pantallas históricas y operativas, y usar la evidencia original del ensayo para el segmento del monitor.
-
-## Grabación inmediata en Windows
-
-1. Abre el portal preparado y deja listas las pestañas de inicio, territorio, multivariado, monitor y calidad.
-2. Abre Recortes con Windows + Mayús + S, selecciona la pestaña de grabación de pantalla y delimita la ventana. Si tu versión ofrece micrófono, actívalo. Como alternativa, utiliza Clipchamp con captura de pantalla y micrófono.
-3. Graba siguiendo la tabla durante unos 120 segundos. En el monitor señala que el material corresponde al ensayo real y muestra el estado «sin cambios».
-4. Guarda el vídeo como `docs/E4/video-portafolio.mp4` o incorpora un enlace accesible al video en la ficha tras revisar permisos. Comprueba voz, duración y legibilidad antes de registrar la entrega.
-
-## Video preparado y uso del plan B
-
-El [MP4 de portafolio](video-portafolio.mp4) dura 2:00 y usa capturas reales del portal. Su locución fue generada por una voz sintética de Windows en español de México. La edición usa cinco bloques: fuentes (0:00–0:21), mapa y concentración (0:21–0:44), índice SHF (0:44–1:08), ensayo en Monitor (1:08–1:36) y calidad (1:36–2:00). La tabla anterior también sirve como guion alternativo para una grabación personal. La [grabación continua de contingencia](plan-b-evidencia.mp4) es un video separado. El montaje documental previo se conserva fuera de la selección de entrega.
+La [grabación de contingencia](plan-b-evidencia.mp4) es una pieza separada. El [observatorio público](https://trusted-data-lab-colima.onrender.com/) está disponible en Render.
